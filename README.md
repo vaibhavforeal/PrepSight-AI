@@ -1,26 +1,30 @@
-# Sprig Food Intelligence
+# PrepSight AI
 
-How much of an ingredient will a restaurant use on a particular day, and what will it cost? Sprig forecasts net demand in kilograms, supplier price in INR/kg and total ingredient cost including waste. Inputs include upcoming events, bookings, capacity, weekday demand and recent quotes.
+**Predict demand. Plan ingredients. Protect margins.**
 
-[Model weights on Hugging Face](https://huggingface.co/mivhaanfr/Sprig-Food-Intelligence) · [Code, offline dashboard and GGUF adapter on GitHub](https://github.com/vaibhavforeal/Sprig-Food-Intelligence)
+PrepSight-2B is a Qwen3.5-2B LoRA adapter for restaurant forecasting.
+
+How much of an ingredient will a restaurant use on a particular day, and what will it cost? PrepSight AI forecasts net demand in kilograms, supplier price in INR/kg and total ingredient cost including waste. Inputs include upcoming events, bookings, capacity, weekday demand and recent quotes.
+
+[Model weights on Hugging Face](https://huggingface.co/mivhaanfr/PrepSight-AI) · [Code, offline dashboard and GGUF adapter on GitHub](https://github.com/vaibhavforeal/PrepSight-AI)
 
 ## Results on 800 held-out forecasts
 
 | Model | Demand WAPE | Price WAPE | Cost WAPE |
 | --- | ---: | ---: | ---: |
 | Qwen3.5-2B base | 2,146.53% | 28.88% | 1,681.97% |
-| Sprig LoRA | 15.56% | 5.70% | 17.72% |
+| PrepSight-2B | 15.56% | 5.70% | 17.72% |
 | Historical baseline | 15.52% | 5.82% | 16.54% |
 
 Lower is better. WAPE divides total absolute error by total actuals. All 800 predictions were valid with constrained JSON decoding. Extreme numeric errors were retained. The historical forecast uses the four latest matching weekdays, the latest price and trailing waste.
 
-Fine-tuning substantially improved the base model. The historical method had lower demand and cost error. Sprig had slightly lower price error. All three differences from history had restaurant-level 95% bootstrap intervals spanning zero. See `comparison.csv` for subgroup errors and `contrasts.csv` for paired differences in percentage points.
+Fine-tuning substantially improved the base model. The historical method had lower demand and cost error. PrepSight AI had slightly lower price error. All three differences from history had restaurant-level 95% bootstrap intervals spanning zero. See `comparison.csv` for subgroup errors and `contrasts.csv` for paired differences in percentage points.
 
 ## Training and scope
 
 The simulator covers 25 fictional Bengaluru restaurants, 10 ingredients and 274,000 daily rows over 2023–2025. No customer identities are used. Adaption Adaptive Data ran deduplication and checklist verification on 1,200 training pairs. We kept original prompts and completions because automatic enhancements changed numerical labels. AutoScientist trained a Qwen3.5-2B LoRA adapter for one epoch with rank 16 and alpha 32.
 
-The test spans July–December 2025 with 200 cases each at 1, 7, 14 and 30 days. Five unseen restaurants account for 400 cases. Only 62 cases include a scheduled event. On those cases Sprig scored 20.91% demand, 4.84% price and 23.07% cost WAPE. These synthetic results do not establish real-world purchasing accuracy or causal event effects. Validate on local observations before operational use.
+The test spans July–December 2025 with 200 cases each at 1, 7, 14 and 30 days. Five unseen restaurants account for 400 cases. Only 62 cases include a scheduled event. On those cases PrepSight AI scored 20.91% demand, 4.84% price and 23.07% cost WAPE. These synthetic results do not establish real-world purchasing accuracy or causal event effects. Validate on local observations before operational use.
 
 ## Run the benchmarked adapter
 
