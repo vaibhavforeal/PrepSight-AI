@@ -1,0 +1,4001 @@
+id,completion
+S00025,"{
+  ""demand_kg"": 95.0,
+  ""price_inr_per_kg"": 87.25,
+  ""cost_inr"": 83.94
+}"
+S00037,"{
+  ""demand_kg"": 1444.5,
+  ""price_inr_per_kg"": 68.03,
+  ""cost_inr"": 982.44
+}"
+S00039,"{
+  ""demand_kg"": 1.336,
+  ""price_inr_per_kg"": 125.34,
+  ""cost_inr"": 167.46
+}"
+S00085,"{
+  ""demand_kg"": 1080.0,
+  ""price_inr_per_kg"": 156.42,
+  ""cost_inr"": 169248.0
+}"
+S00101,"{
+  ""demand_kg"": 483.42,
+  ""price_inr_per_kg"": 49.33,
+  ""cost_inr"": 23879.57
+}"
+S00124,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 35.24,
+  ""cost_inr"": 352.4
+}"
+S00146,"{
+  ""demand_kg"": 10.04,
+  ""price_inr_per_kg"": 54.23,
+  ""cost_inr"": 544.08
+}"
+S00153,"{
+  ""demand_kg"": 49.25,
+  ""price_inr_per_kg"": 393.84,
+  ""cost_inr"": 19380.0
+}"
+S00161,"{
+  ""demand_kg"": 38.825,
+  ""price_inr_per_kg"": 145.62,
+  ""cost_inr"": 56.44
+}"
+S00180,"{
+  ""demand_kg"": 134.4,
+  ""price_inr_per_kg"": 145.59,
+  ""cost_inr"": 195.82
+}"
+S00246,"{
+  ""demand_kg"": 10.635,
+  ""price_inr_per_kg"": 229.09,
+  ""cost_inr"": 243.30
+}"
+S00262,"{
+  ""demand_kg"": 18.93,
+  ""price_inr_per_kg"": 181.23,
+  ""cost_inr"": 3428.66
+}"
+S00270,"{
+  ""demand_kg"": 86.8,
+  ""price_inr_per_kg"": 170.8,
+  ""cost_inr"": 148.62
+}"
+S00278,"{
+  ""demand_kg"": 193.47,
+  ""price_inr_per_kg"": 71.48,
+  ""cost_inr"": 138.32
+}"
+S00328,"{
+  ""demand_kg"": 290,
+  ""price_inr_per_kg"": 156.71,
+  ""cost_inr"": 45645.9
+}"
+S00336,"{
+  ""demand_kg"": 137.5,
+  ""price_inr_per_kg"": 69.93,
+  ""cost_inr"": 95.97
+}"
+S00356,"{
+  ""demand_kg"": 233.8,
+  ""price_inr_per_kg"": 115.26,
+  ""cost_inr"": 26945.64
+}"
+S00364,"{
+  ""demand_kg"": 1.975,
+  ""price_inr_per_kg"": 70.01,
+  ""cost_inr"": 138.51
+}"
+S00369,"{
+  ""demand_kg"": 20.0,
+  ""price_inr_per_kg"": 73.96,
+  ""cost_inr"": 147.92
+}"
+S00385,"{
+  ""demand_kg"": 18.876,
+  ""price_inr_per_kg"": 34.92,
+  ""cost_inr"": 659.99
+}"
+S00410,"{
+  ""demand_kg"": 15.2,
+  ""price_inr_per_kg"": 48.45,
+  ""cost_inr"": 73.64
+}"
+S00413,"{
+  ""demand_kg"": 1126.5,
+  ""price_inr_per_kg"": 380.72,
+  ""cost_inr"": 428886.64
+}"
+S00415,"{
+  ""demand_kg"": 457.5,
+  ""price_inr_per_kg"": 378.72,
+  ""cost_inr"": 173415.6
+}"
+S00421,"{
+  ""demand_kg"": 90.0,
+  ""price_inr_per_kg"": 138.24,
+  ""cost_inr"": 12374.4
+}"
+S00441,"{
+  ""demand_kg"": 81.75,
+  ""price_inr_per_kg"": 88.46,
+  ""cost_inr"": 7234.54
+}"
+S00456,"{
+  ""demand_kg"": 13.086,
+  ""price_inr_per_kg"": 35.39,
+  ""cost_inr"": 46.00
+}"
+S00461,"{
+  ""demand_kg"": 1060.0,
+  ""price_inr_per_kg"": 158.31,
+  ""cost_inr"": 168.05
+}"
+S00466,"{
+  ""demand_kg"": 20.74,
+  ""price_inr_per_kg"": 52.72,
+  ""cost_inr"": 52.15
+}"
+S00477,"{
+  ""demand_kg"": 95.0,
+  ""price_inr_per_kg"": 103.24,
+  ""cost_inr"": 98.15
+}"
+S00481,"{
+  ""demand_kg"": 2816.0,
+  ""price_inr_per_kg"": 47.53,
+  ""cost_inr"": 134112.0
+}"
+S00504,"{
+  ""demand_kg"": 515,
+  ""price_inr_per_kg"": 382.21,
+  ""cost_inr"": 196847.55
+}"
+S00505,"{
+  ""demand_kg"": 28.0,
+  ""price_inr_per_kg"": 179.32,
+  ""cost_inr"": 50400.0
+}"
+S00522,"{
+  ""demand_kg"": 552.0,
+  ""price_inr_per_kg"": 90.63,
+  ""cost_inr"": 49999.98
+}"
+S00523,"{
+  ""demand_kg"": 1036.4,
+  ""price_inr_per_kg"": 72.33,
+  ""cost_inr"": 7495.04
+}"
+S00560,"{
+  ""demand_kg"": 280.8,
+  ""price_inr_per_kg"": 210.21,
+  ""cost_inr"": 58999.88
+}"
+S00568,"{
+  ""demand_kg"": 15.25,
+  ""price_inr_per_kg"": 45.12,
+  ""cost_inr"": 68.82
+}"
+S00589,"{
+  ""demand_kg"": 958.44,
+  ""price_inr_per_kg"": 288.70,
+  ""cost_inr"": 277.17
+}"
+S00590,"{
+  ""demand_kg"": 15.21,
+  ""price_inr_per_kg"": 38.66,
+  ""cost_inr"": 588.97
+}"
+S00591,"{
+  ""demand_kg"": 63.72,
+  ""price_inr_per_kg"": 433.76,
+  ""cost_inr"": 27650.06
+}"
+S00594,"{
+  ""demand_kg"": 22.4,
+  ""price_inr_per_kg"": 394.56,
+  ""cost_inr"": 8842.04
+}"
+S00600,"{
+  ""demand_kg"": 420.6,
+  ""price_inr_per_kg"": 167.26,
+  ""cost_inr"": 699.99
+}"
+S00607,"{
+  ""demand_kg"": 18.75,
+  ""price_inr_per_kg"": 40.77,
+  ""cost_inr"": 762.375
+}"
+S00633,"{
+  ""demand_kg"": 101.65,
+  ""price_inr_per_kg"": 379.19,
+  ""cost_inr"": 38620.57
+}"
+S00637,"{
+  ""demand_kg"": 1.563,
+  ""price_inr_per_kg"": 110.00,
+  ""cost_inr"": 171.84
+}"
+S00640,"{
+  ""demand_kg"": 128.25,
+  ""price_inr_per_kg"": 47.15,
+  ""cost_inr"": 6045.75
+}"
+S00693,"{
+  ""demand_kg"": 16.395,
+  ""price_inr_per_kg"": 38.62,
+  ""cost_inr"": 63.41
+}"
+S00731,"{
+  ""demand_kg"": 10.2,
+  ""price_inr_per_kg"": 26.11,
+  ""cost_inr"": 26.71
+}"
+S00735,"{
+  ""demand_kg"": 84.0,
+  ""price_inr_per_kg"": 111.05,
+  ""cost_inr"": 9339.6
+}"
+S00750,"{
+  ""demand_kg"": 118.8,
+  ""price_inr_per_kg"": 111.83,
+  ""cost_inr"": 131.02
+}"
+S00754,"{
+  ""demand_kg"": 18.36,
+  ""price_inr_per_kg"": 55.36,
+  ""cost_inr"": 1017.04
+}"
+S00756,"{
+  ""demand_kg"": 86.29,
+  ""price_inr_per_kg"": 86.29,
+  ""cost_inr"": 74.46
+}"
+S00777,"{
+  ""demand_kg"": 15.786,
+  ""price_inr_per_kg"": 52.95,
+  ""cost_inr"": 83.41
+}"
+S00785,"{
+  ""demand_kg"": 142.8,
+  ""price_inr_per_kg"": 110.3,
+  ""cost_inr"": 157.56
+}"
+S00870,"{
+  ""demand_kg"": 10.25,
+  ""price_inr_per_kg"": 194.64,
+  ""cost_inr"": 199.99
+}"
+S00872,"{
+  ""demand_kg"": 280.0,
+  ""price_inr_per_kg"": 50.73,
+  ""cost_inr"": 14194.4
+}"
+S00873,"{
+  ""demand_kg"": 102.5,
+  ""price_inr_per_kg"": 31.3,
+  ""cost_inr"": 31.97
+}"
+S00881,"{
+  ""demand_kg"": 15.865,
+  ""price_inr_per_kg"": 35.32,
+  ""cost_inr"": 560.00
+}"
+S00917,"{
+  ""demand_kg"": 13.4,
+  ""price_inr_per_kg"": 46.05,
+  ""cost_inr"": 46.05
+}"
+S00933,"{
+  ""demand_kg"": 137.5,
+  ""price_inr_per_kg"": 387.31,
+  ""cost_inr"": 532.66
+}"
+S00969,"{
+  ""demand_kg"": 280.0,
+  ""price_inr_per_kg"": 190.45,
+  ""cost_inr"": 53326.0
+}"
+S00977,"{
+  ""demand_kg"": 76.8,
+  ""price_inr_per_kg"": 282.52,
+  ""cost_inr"": 21684.0
+}"
+S01065,"{
+  ""demand_kg"": 138.6,
+  ""price_inr_per_kg"": 393.53,
+  ""cost_inr"": 545.17
+}"
+S01115,"{
+  ""demand_kg"": 117.6,
+  ""price_inr_per_kg"": 33.59,
+  ""cost_inr"": 39.56
+}"
+S01117,"{
+  ""demand_kg"": 252.7,
+  ""price_inr_per_kg"": 65.88,
+  ""cost_inr"": 16650.04
+}"
+S01136,"{
+  ""demand_kg"": 17.52,
+  ""price_inr_per_kg"": 153.58,
+  ""cost_inr"": 2694.67
+}"
+S01146,"{
+  ""demand_kg"": 91.8,
+  ""price_inr_per_kg"": 83.22,
+  ""cost_inr"": 76.34
+}"
+S01177,"{
+  ""demand_kg"": 183.0,
+  ""price_inr_per_kg"": 37.72,
+  ""cost_inr"": 6910.04
+}"
+S01179,"{
+  ""demand_kg"": 6.5,
+  ""price_inr_per_kg"": 430.95,
+  ""cost_inr"": 2799.21
+}"
+S01192,"{
+  ""demand_kg"": 80.448,
+  ""price_inr_per_kg"": 31.86,
+  ""cost_inr"": 2563.01
+}"
+S01193,"{
+  ""demand_kg"": 61.8,
+  ""price_inr_per_kg"": 42.78,
+  ""cost_inr"": 2640.04
+}"
+S01213,"{
+  ""demand_kg"": 49.75,
+  ""price_inr_per_kg"": 84.3,
+  ""cost_inr"": 41.92
+}"
+S01233,"{
+  ""demand_kg"": 18.636,
+  ""price_inr_per_kg"": 35.94,
+  ""cost_inr"": 670.00
+}"
+S01271,"{
+  ""demand_kg"": 38.42,
+  ""price_inr_per_kg"": 38.05,
+  ""cost_inr"": 38.42
+}"
+S01282,"{
+  ""demand_kg"": 13.379,
+  ""price_inr_per_kg"": 44.08,
+  ""cost_inr"": 58.92
+}"
+S01361,"{
+  ""demand_kg"": 1.519,
+  ""price_inr_per_kg"": 86.64,
+  ""cost_inr"": 131.68
+}"
+S01392,"{
+  ""demand_kg"": 102.5,
+  ""price_inr_per_kg"": 31.76,
+  ""cost_inr"": 3248.5
+}"
+S01447,"{
+  ""demand_kg"": 93.39,
+  ""price_inr_per_kg"": 87.76,
+  ""cost_inr"": 82.16
+}"
+S01497,"{
+  ""demand_kg"": 7.2,
+  ""price_inr_per_kg"": 29.93,
+  ""cost_inr"": 21.51
+}"
+S01512,"{
+  ""demand_kg"": 168.58,
+  ""price_inr_per_kg"": 183.20,
+  ""cost_inr"": 308.80
+}"
+S01524,"{
+  ""demand_kg"": 420.0,
+  ""price_inr_per_kg"": 163.43,
+  ""cost_inr"": 68754.0
+}"
+S01538,"{
+  ""demand_kg"": 138.0,
+  ""price_inr_per_kg"": 1555.0,
+  ""cost_inr"": 1699.0
+}"
+S01586,"{
+  ""demand_kg"": 1400.0,
+  ""price_inr_per_kg"": 400.49,
+  ""cost_inr"": 560640.0
+}"
+S01592,"{
+  ""demand_kg"": 17.194,
+  ""price_inr_per_kg"": 44.59,
+  ""cost_inr"": 76.63
+}"
+S01616,"{
+  ""demand_kg"": 1120.0,
+  ""price_inr_per_kg"": 160.12,
+  ""cost_inr"": 179.20
+}"
+S01624,"{
+  ""demand_kg"": 16.373,
+  ""price_inr_per_kg"": 38.41,
+  ""cost_inr"": 64.00
+}"
+S01631,"{
+  ""demand_kg"": 74.75,
+  ""price_inr_per_kg"": 91.08,
+  ""cost_inr"": 68.02
+}"
+S01652,"{
+  ""demand_kg"": 12.859,
+  ""price_inr_per_kg"": 49.70,
+  ""cost_inr"": 63.82
+}"
+S01657,"{
+  ""demand_kg"": 10.38,
+  ""price_inr_per_kg"": 172.68,
+  ""cost_inr"": 179.99
+}"
+S01758,"{
+  ""demand_kg"": 1400.5,
+  ""price_inr_per_kg"": 66.36,
+  ""cost_inr"": 9299.64
+}"
+S01761,"{
+  ""demand_kg"": 798.0,
+  ""price_inr_per_kg"": 110.01,
+  ""cost_inr"": 87829.80
+}"
+S01763,"{
+  ""demand_kg"": 18.84,
+  ""price_inr_per_kg"": 44.54,
+  ""cost_inr"": 840.16
+}"
+S01767,"{
+  ""demand_kg"": 17.8,
+  ""price_inr_per_kg"": 35.65,
+  ""cost_inr"": 632.35
+}"
+S01791,"{
+  ""demand_kg"": 96.83,
+  ""price_inr_per_kg"": 263.99,
+  ""cost_inr"": 25580.67
+}"
+S01836,"{
+  ""demand_kg"": 17.42,
+  ""price_inr_per_kg"": 150.86,
+  ""cost_inr"": 2621.04
+}"
+S01844,"{
+  ""demand_kg"": 101.8,
+  ""price_inr_per_kg"": 90.26,
+  ""cost_inr"": 91.54
+}"
+S01879,"{
+  ""demand_kg"": 88.0,
+  ""price_inr_per_kg"": 156.44,
+  ""cost_inr"": 137.47
+}"
+S01898,"{
+  ""demand_kg"": 10.112,
+  ""price_inr_per_kg"": 167.16,
+  ""cost_inr"": 169.07
+}"
+S01944,"{
+  ""demand_kg"": 280.0,
+  ""price_inr_per_kg"": 49.22,
+  ""cost_inr"": 13772.0
+}"
+S01969,"{
+  ""demand_kg"": 118.0,
+  ""price_inr_per_kg"": 399.22,
+  ""cost_inr"": 472.07
+}"
+S01998,"{
+  ""demand_kg"": 70.2,
+  ""price_inr_per_kg"": 102.12,
+  ""cost_inr"": 71.66
+}"
+S02018,"{
+  ""demand_kg"": 14.871,
+  ""price_inr_per_kg"": 33.12,
+  ""cost_inr"": 49.15
+}"
+S02026,"{
+  ""demand_kg"": 333.0,
+  ""price_inr_per_kg"": 71.66,
+  ""cost_inr"": 238.97
+}"
+S02028,"{
+  ""demand_kg"": 280.0,
+  ""price_inr_per_kg"": 65.8,
+  ""cost_inr"": 184.0
+}"
+S02039,"{
+  ""demand_kg"": 27.48,
+  ""price_inr_per_kg"": 68.45,
+  ""cost_inr"": 188.17
+}"
+S02064,"{
+  ""demand_kg"": 113.66,
+  ""price_inr_per_kg"": 113.66,
+  ""cost_inr"": 128.99
+}"
+S02065,"{
+  ""demand_kg"": 124.8,
+  ""price_inr_per_kg"": 171.64,
+  ""cost_inr"": 212.27
+}"
+S02068,"{
+  ""demand_kg"": 86.58,
+  ""price_inr_per_kg"": 161.77,
+  ""cost_inr"": 139.99
+}"
+S02088,"{
+  ""demand_kg"": 308.4,
+  ""price_inr_per_kg"": 403.49,
+  ""cost_inr"": 124476.6
+}"
+S02100,"{
+  ""demand_kg"": 15.3,
+  ""price_inr_per_kg"": 35.65,
+  ""cost_inr"": 544.84
+}"
+S02105,"{
+  ""demand_kg"": 810,
+  ""price_inr_per_kg"": 1800,
+  ""cost_inr"": 1452
+}"
+S02150,"{
+  ""demand_kg"": 68.6,
+  ""price_inr_per_kg"": 41.96,
+  ""cost_inr"": 287.64
+}"
+S02167,"{
+  ""demand_kg"": 480.0,
+  ""price_inr_per_kg"": 435.57,
+  ""cost_inr"": 209280.0
+}"
+S02177,"{
+  ""demand_kg"": 12.696,
+  ""price_inr_per_kg"": 42.55,
+  ""cost_inr"": 53.84
+}"
+S02178,"{
+  ""demand_kg"": 15.942,
+  ""price_inr_per_kg"": 45.42,
+  ""cost_inr"": 72.47
+}"
+S02185,"{
+  ""demand_kg"": 190.0,
+  ""price_inr_per_kg"": 159.74,
+  ""cost_inr"": 30350.6
+}"
+S02196,"{
+  ""demand_kg"": 9.68,
+  ""price_inr_per_kg"": 112.55,
+  ""cost_inr"": 1090.47
+}"
+S02224,"{
+  ""demand_kg"": 147.55,
+  ""price_inr_per_kg"": 376.88,
+  ""cost_inr"": 55678.66
+}"
+S02247,"{
+  ""demand_kg"": 18.75,
+  ""price_inr_per_kg"": 32.89,
+  ""cost_inr"": 618.13
+}"
+S02254,"{
+  ""demand_kg"": 8.5,
+  ""price_inr_per_kg"": 53.04,
+  ""cost_inr"": 53.04
+}"
+S02285,"{
+  ""demand_kg"": 152.11,
+  ""price_inr_per_kg"": 157.81,
+  ""cost_inr"": 240.47
+}"
+S02288,"{
+  ""demand_kg"": 26200,
+  ""price_inr_per_kg"": 35.97,
+  ""cost_inr"": 94200.0
+}"
+S02299,"{
+  ""demand_kg"": 22.0,
+  ""price_inr_per_kg"": 293.06,
+  ""cost_inr"": 644.14
+}"
+S02300,"{
+  ""demand_kg"": 20.034,
+  ""price_inr_per_kg"": 35.86,
+  ""cost_inr"": 71.38
+}"
+S02309,"{
+  ""demand_kg"": 80.0,
+  ""price_inr_per_kg"": 99.08,
+  ""cost_inr"": 79.23
+}"
+S02334,"{
+  ""demand_kg"": 12.6,
+  ""price_inr_per_kg"": 162.64,
+  ""cost_inr"": 20520.0
+}"
+S02358,"{
+  ""demand_kg"": 7.77,
+  ""price_inr_per_kg"": 428.45,
+  ""cost_inr"": 3332.67
+}"
+S02359,"{
+  ""demand_kg"": 8.0,
+  ""price_inr_per_kg"": 54.55,
+  ""cost_inr"": 436.4
+}"
+S02381,"{
+  ""demand_kg"": 229.4,
+  ""price_inr_per_kg"": 30.1,
+  ""cost_inr"": 68.2
+}"
+S02402,"{
+  ""demand_kg"": 27.88,
+  ""price_inr_per_kg"": 68.87,
+  ""cost_inr"": 1922.06
+}"
+S02436,"{
+  ""demand_kg"": 37.94,
+  ""price_inr_per_kg"": 169.07,
+  ""cost_inr"": 64107.67
+}"
+S02454,"{
+  ""demand_kg"": 58.14,
+  ""price_inr_per_kg"": 427.31,
+  ""cost_inr"": 24895.67
+}"
+S02475,"{
+  ""demand_kg"": 8160.0,
+  ""price_inr_per_kg"": 32.99,
+  ""cost_inr"": 269344.8
+}"
+S02507,"{
+  ""demand_kg"": 3000.0,
+  ""price_inr_per_kg"": 70.79,
+  ""cost_inr"": 210000.0
+}"
+S02520,"{
+  ""demand_kg"": 470.6,
+  ""price_inr_per_kg"": 172.21,
+  ""cost_inr"": 810.02
+}"
+S02526,"{
+  ""demand_kg"": 10.2,
+  ""price_inr_per_kg"": 172.22,
+  ""cost_inr"": 175.23
+}"
+S02568,"{
+  ""demand_kg"": 115.8,
+  ""price_inr_per_kg"": 98.34,
+  ""cost_inr"": 113.78
+}"
+S02579,"{
+  ""demand_kg"": 780,
+  ""price_inr_per_kg"": 442.22,
+  ""cost_inr"": 345156.0
+}"
+S02621,"{
+  ""demand_kg"": 1350,
+  ""price_inr_per_kg"": 73.08,
+  ""cost_inr"": 9861.3
+}"
+S02632,"{
+  ""demand_kg"": 19.427,
+  ""price_inr_per_kg"": 37.75,
+  ""cost_inr"": 73.41
+}"
+S02653,"{
+  ""demand_kg"": 10.04,
+  ""price_inr_per_kg"": 46.01,
+  ""cost_inr"": 46.01
+}"
+S02657,"{
+  ""demand_kg"": 750,
+  ""price_inr_per_kg"": 49.87,
+  ""cost_inr"": 37425.0
+}"
+S02666,"{
+  ""demand_kg"": 8.52,
+  ""price_inr_per_kg"": 36.71,
+  ""cost_inr"": 31.34
+}"
+S02699,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 144.09,
+  ""cost_inr"": 14.41
+}"
+S02721,"{
+  ""demand_kg"": 502.5,
+  ""price_inr_per_kg"": 133.69,
+  ""cost_inr"": 67230.75
+}"
+S02753,"{
+  ""demand_kg"": 20.0,
+  ""price_inr_per_kg"": 73.3,
+  ""cost_inr"": 146.6
+}"
+S02766,"{
+  ""demand_kg"": 10.646,
+  ""price_inr_per_kg"": 189.93,
+  ""cost_inr"": 2023.99
+}"
+S02782,"{
+  ""demand_kg"": 17.733,
+  ""price_inr_per_kg"": 42.19,
+  ""cost_inr"": 74.86
+}"
+S02789,"{
+  ""demand_kg"": 1.1275,
+  ""price_inr_per_kg"": 86.14,
+  ""cost_inr"": 96.91
+}"
+S02807,"{
+  ""demand_kg"": 8.87,
+  ""price_inr_per_kg"": 55.25,
+  ""cost_inr"": 48.99
+}"
+S02814,"{
+  ""demand_kg"": 10.38,
+  ""price_inr_per_kg"": 153.57,
+  ""cost_inr"": 158.13
+}"
+S02816,"{
+  ""demand_kg"": 18.3,
+  ""price_inr_per_kg"": 46.32,
+  ""cost_inr"": 848.14
+}"
+S02833,"{
+  ""demand_kg"": 179.5,
+  ""price_inr_per_kg"": 166.09,
+  ""cost_inr"": 297.94
+}"
+S02835,"{
+  ""demand_kg"": 95.8,
+  ""price_inr_per_kg"": 73.67,
+  ""cost_inr"": 70.41
+}"
+S02837,"{
+  ""demand_kg"": 190,
+  ""price_inr_per_kg"": 51.6,
+  ""cost_inr"": 98.04
+}"
+S02848,"{
+  ""demand_kg"": 374.4,
+  ""price_inr_per_kg"": 125.34,
+  ""cost_inr"": 46950.6
+}"
+S02851,"{
+  ""demand_kg"": 115.4,
+  ""price_inr_per_kg"": 32.27,
+  ""cost_inr"": 37.15
+}"
+S02867,"{
+  ""demand_kg"": 10.56,
+  ""price_inr_per_kg"": 51.83,
+  ""cost_inr"": 54.76
+}"
+S02871,"{
+  ""demand_kg"": 190,
+  ""price_inr_per_kg"": 50.90,
+  ""cost_inr"": 9671.1
+}"
+S02872,"{
+  ""demand_kg"": 81.8,
+  ""price_inr_per_kg"": 28.41,
+  ""cost_inr"": 23.09
+}"
+S02874,"{
+  ""demand_kg"": 77.25,
+  ""price_inr_per_kg"": 84.10,
+  ""cost_inr"": 6495.00
+}"
+S02887,"{
+  ""demand_kg"": 13.116,
+  ""price_inr_per_kg"": 43.53,
+  ""cost_inr"": 57.16
+}"
+S02927,"{
+  ""demand_kg"": 17.04,
+  ""price_inr_per_kg"": 53.44,
+  ""cost_inr"": 912.02
+}"
+S02973,"{
+  ""demand_kg"": 7.49,
+  ""price_inr_per_kg"": 42.98,
+  ""cost_inr"": 32.27
+}"
+S02981,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 181.54,
+  ""cost_inr"": 181.54
+}"
+S02983,"{
+  ""demand_kg"": 111.5,
+  ""price_inr_per_kg"": 32.46,
+  ""cost_inr"": 36.04
+}"
+S02985,"{
+  ""demand_kg"": 140,
+  ""price_inr_per_kg"": 68.47,
+  ""cost_inr"": 9584.8
+}"
+S02987,"{
+  ""demand_kg"": 159.5,
+  ""price_inr_per_kg"": 46.88,
+  ""cost_inr"": 7473.6
+}"
+S02994,"{
+  ""demand_kg"": 36.319,
+  ""price_inr_per_kg"": 69.02,
+  ""cost_inr"": 25069.02
+}"
+S03016,"{
+  ""demand_kg"": 78.25,
+  ""price_inr_per_kg"": 107.49,
+  ""cost_inr"": 84.11
+}"
+S03033,"{
+  ""demand_kg"": 12.558,
+  ""price_inr_per_kg"": 37.60,
+  ""cost_inr"": 47.88
+}"
+S03035,"{
+  ""demand_kg"": 14.41,
+  ""price_inr_per_kg"": 35.39,
+  ""cost_inr"": 51.00
+}"
+S03042,"{
+  ""demand_kg"": 78.75,
+  ""price_inr_per_kg"": 48.47,
+  ""cost_inr"": 38.15
+}"
+S03130,"{
+  ""demand_kg"": 754.0,
+  ""price_inr_per_kg"": 388.94,
+  ""cost_inr"": 293856.6
+}"
+S03145,"{
+  ""demand_kg"": 79.5,
+  ""price_inr_per_kg"": 199.2,
+  ""cost_inr"": 15830.8
+}"
+S03147,"{
+  ""demand_kg"": 58.2,
+  ""price_inr_per_kg"": 423.32,
+  ""cost_inr"": 24650.04
+}"
+S03188,"{
+  ""demand_kg"": 1479.65,
+  ""price_inr_per_kg"": 270.10,
+  ""cost_inr"": 399599.95
+}"
+S03198,"{
+  ""demand_kg"": 135.0,
+  ""price_inr_per_kg"": 232.49,
+  ""cost_inr"": 314.07
+}"
+S03201,"{
+  ""demand_kg"": 81.0,
+  ""price_inr_per_kg"": 47.89,
+  ""cost_inr"": 38.87
+}"
+S03209,"{
+  ""demand_kg"": 4.1,
+  ""price_inr_per_kg"": 40.18,
+  ""cost_inr"": 164.28
+}"
+S03215,"{
+  ""demand_kg"": 1168.0,
+  ""price_inr_per_kg"": 36.14,
+  ""cost_inr"": 42200.0
+}"
+S03224,"{
+  ""demand_kg"": 13.8,
+  ""price_inr_per_kg"": 189.04,
+  ""cost_inr"": 2606.42
+}"
+S03280,"{
+  ""demand_kg"": 16.87,
+  ""price_inr_per_kg"": 37.68,
+  ""cost_inr"": 63.56
+}"
+S03305,"{
+  ""demand_kg"": 293.5,
+  ""price_inr_per_kg"": 143.21,
+  ""cost_inr"": 41938.62
+}"
+S03316,"{
+  ""demand_kg"": 127.0,
+  ""price_inr_per_kg"": 253.44,
+  ""cost_inr"": 322.47
+}"
+S03337,"{
+  ""demand_kg"": 525.75,
+  ""price_inr_per_kg"": 46.90,
+  ""cost_inr"": 24738.125
+}"
+S03366,"{
+  ""demand_kg"": 475.75,
+  ""price_inr_per_kg"": 146.17,
+  ""cost_inr"": 70538.57
+}"
+S03373,"{
+  ""demand_kg"": 11.76,
+  ""price_inr_per_kg"": 32.33,
+  ""cost_inr"": 37.88
+}"
+S03380,"{
+  ""demand_kg"": 117.6,
+  ""price_inr_per_kg"": 34.92,
+  ""cost_inr"": 4105.2
+}"
+S03394,"{
+  ""demand_kg"": 1.869,
+  ""price_inr_per_kg"": 36.3,
+  ""cost_inr"": 36.3
+}"
+S03398,"{
+  ""demand_kg"": 674.0,
+  ""price_inr_per_kg"": 419.52,
+  ""cost_inr"": 282.66
+}"
+S03426,"{
+  ""demand_kg"": 15.534,
+  ""price_inr_per_kg"": 45.89,
+  ""cost_inr"": 71.17
+}"
+S03427,"{
+  ""demand_kg"": 13.696,
+  ""price_inr_per_kg"": 43.57,
+  ""cost_inr"": 59.50
+}"
+S03432,"{
+  ""demand_kg"": 50.56,
+  ""price_inr_per_kg"": 386.86,
+  ""cost_inr"": 19550.44
+}"
+S03462,"{
+  ""demand_kg"": 18.075,
+  ""price_inr_per_kg"": 270.65,
+  ""cost_inr"": 4888.87
+}"
+S03505,"{
+  ""demand_kg"": 97.01,
+  ""price_inr_per_kg"": 97.01,
+  ""cost_inr"": 95.01
+}"
+S03516,"{
+  ""demand_kg"": 102.5,
+  ""price_inr_per_kg"": 160.41,
+  ""cost_inr"": 16420.0
+}"
+S03532,"{
+  ""demand_kg"": 284.4,
+  ""price_inr_per_kg"": 182.62,
+  ""cost_inr"": 51620.44
+}"
+S03585,"{
+  ""demand_kg"": 13.575,
+  ""price_inr_per_kg"": 260.09,
+  ""cost_inr"": 352.97
+}"
+S03603,"{
+  ""demand_kg"": 12.293,
+  ""price_inr_per_kg"": 47.89,
+  ""cost_inr"": 58.86
+}"
+S03610,"{
+  ""demand_kg"": 84.0,
+  ""price_inr_per_kg"": 168.24,
+  ""cost_inr"": 14136.0
+}"
+S03624,"{
+  ""demand_kg"": 5.001,
+  ""price_inr_per_kg"": 421.94,
+  ""cost_inr"": 2110.00
+}"
+S03656,"{
+  ""demand_kg"": 77.1,
+  ""price_inr_per_kg"": 33.51,
+  ""cost_inr"": 258.97
+}"
+S03659,"{
+  ""demand_kg"": 23.75,
+  ""price_inr_per_kg"": 39.44,
+  ""cost_inr"": 93.76
+}"
+S03669,"{
+  ""demand_kg"": 283.75,
+  ""price_inr_per_kg"": 64.69,
+  ""cost_inr"": 18350.07
+}"
+S03674,"{
+  ""demand_kg"": 57.06,
+  ""price_inr_per_kg"": 38.41,
+  ""cost_inr"": 219.36
+}"
+S03688,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 151.66,
+  ""cost_inr"": 1516.60
+}"
+S03726,"{
+  ""demand_kg"": 43.0,
+  ""price_inr_per_kg"": 35.32,
+  ""cost_inr"": 152.16
+}"
+S03745,"{
+  ""demand_kg"": 14.54,
+  ""price_inr_per_kg"": 59.46,
+  ""cost_inr"": 865.44
+}"
+S03758,"{
+  ""demand_kg"": 168.5,
+  ""price_inr_per_kg"": 117.67,
+  ""cost_inr"": 19848.04
+}"
+S03764,"{
+  ""demand_kg"": 10.08,
+  ""price_inr_per_kg"": 41.65,
+  ""cost_inr"": 416.52
+}"
+S03778,"{
+  ""demand_kg"": 17.134,
+  ""price_inr_per_kg"": 34.69,
+  ""cost_inr"": 59.42
+}"
+S03784,"{
+  ""demand_kg"": 15.3,
+  ""price_inr_per_kg"": 47.95,
+  ""cost_inr"": 73.44
+}"
+S03810,"{
+  ""demand_kg"": 1250.0,
+  ""price_inr_per_kg"": 93.97,
+  ""cost_inr"": 117712.5
+}"
+S03817,"{
+  ""demand_kg"": 1240.0,
+  ""price_inr_per_kg"": 74.11,
+  ""cost_inr"": 91964.0
+}"
+S03874,"{
+  ""demand_kg"": 213.85,
+  ""price_inr_per_kg"": 49.05,
+  ""cost_inr"": 10481.67
+}"
+S03913,"{
+  ""demand_kg"": 480.0,
+  ""price_inr_per_kg"": 131.99,
+  ""cost_inr"": 63297.6
+}"
+S03918,"{
+  ""demand_kg"": 55.883,
+  ""price_inr_per_kg"": 69.42,
+  ""cost_inr"": 38.74
+}"
+S03932,"{
+  ""demand_kg"": 81.75,
+  ""price_inr_per_kg"": 240.98,
+  ""cost_inr"": 19668.07
+}"
+S03933,"{
+  ""demand_kg"": 32.5,
+  ""price_inr_per_kg"": 49.84,
+  ""cost_inr"": 16.28
+}"
+S03934,"{
+  ""demand_kg"": 114.02,
+  ""price_inr_per_kg"": 259.31,
+  ""cost_inr"": 296.17
+}"
+S03941,"{
+  ""demand_kg"": 1448.2,
+  ""price_inr_per_kg"": 240.78,
+  ""cost_inr"": 3481.04
+}"
+S03956,"{
+  ""demand_kg"": 50.135,
+  ""price_inr_per_kg"": 66.06,
+  ""cost_inr"": 33.105
+}"
+S03957,"{
+  ""demand_kg"": 1504.0,
+  ""price_inr_per_kg"": 247.91,
+  ""cost_inr"": 372.66
+}"
+S03959,"{
+  ""demand_kg"": 494.5,
+  ""price_inr_per_kg"": 393.56,
+  ""cost_inr"": 194580.6
+}"
+S03982,"{
+  ""demand_kg"": 53.0,
+  ""price_inr_per_kg"": 59.12,
+  ""cost_inr"": 313.88
+}"
+S04013,"{
+  ""demand_kg"": 109.8,
+  ""price_inr_per_kg"": 408.98,
+  ""cost_inr"": 446.16
+}"
+S04016,"{
+  ""demand_kg"": 15.286,
+  ""price_inr_per_kg"": 42.59,
+  ""cost_inr"": 65.11
+}"
+S04020,"{
+  ""demand_kg"": 7.4532,
+  ""price_inr_per_kg"": 43.23,
+  ""cost_inr"": 322.21
+}"
+S04027,"{
+  ""demand_kg"": 476.0,
+  ""price_inr_per_kg"": 405.73,
+  ""cost_inr"": 194000.0
+}"
+S04031,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 46.94,
+  ""cost_inr"": 46.94
+}"
+S04037,"{
+  ""demand_kg"": 13.327,
+  ""price_inr_per_kg"": 63.76,
+  ""cost_inr"": 85.00
+}"
+S04050,"{
+  ""demand_kg"": 294.5,
+  ""price_inr_per_kg"": 364.78,
+  ""cost_inr"": 107488.22
+}"
+S04075,"{
+  ""demand_kg"": 899.0,
+  ""price_inr_per_kg"": 269.14,
+  ""cost_inr"": 242.33
+}"
+S04117,"{
+  ""demand_kg"": 140.0,
+  ""price_inr_per_kg"": 387.69,
+  ""cost_inr"": 54327.6
+}"
+S04125,"{
+  ""demand_kg"": 112.0,
+  ""price_inr_per_kg"": 196.77,
+  ""cost_inr"": 220.0
+}"
+S04130,"{
+  ""demand_kg"": 1462.05,
+  ""price_inr_per_kg"": 236.54,
+  ""cost_inr"": 346.17
+}"
+S04155,"{
+  ""demand_kg"": 95.78,
+  ""price_inr_per_kg"": 275.67,
+  ""cost_inr"": 26450.07
+}"
+S04170,"{
+  ""demand_kg"": 161.25,
+  ""price_inr_per_kg"": 37.47,
+  ""cost_inr"": 6058.07
+}"
+S04171,"{
+  ""demand_kg"": 472.5,
+  ""price_inr_per_kg"": 83.63,
+  ""cost_inr"": 39578.57
+}"
+S04184,"{
+  ""demand_kg"": 43.8,
+  ""price_inr_per_kg"": 84.52,
+  ""cost_inr"": 370.04
+}"
+S04212,"{
+  ""demand_kg"": 118.23,
+  ""price_inr_per_kg"": 163.14,
+  ""cost_inr"": 192.85
+}"
+S04241,"{
+  ""demand_kg"": 81.427,
+  ""price_inr_per_kg"": 60.34,
+  ""cost_inr"": 49.41
+}"
+S04260,"{
+  ""demand_kg"": 1572.0,
+  ""price_inr_per_kg"": 216.82,
+  ""cost_inr"": 338.04
+}"
+S04278,"{
+  ""demand_kg"": 10.32,
+  ""price_inr_per_kg"": 27.71,
+  ""cost_inr"": 286.54
+}"
+S04280,"{
+  ""demand_kg"": 141.35,
+  ""price_inr_per_kg"": 68.7,
+  ""cost_inr"": 97.19
+}"
+S04291,"{
+  ""demand_kg"": 332.0,
+  ""price_inr_per_kg"": 165.16,
+  ""cost_inr"": 54800.0
+}"
+S04318,"{
+  ""demand_kg"": 190,
+  ""price_inr_per_kg"": 52.34,
+  ""cost_inr"": 9944.6
+}"
+S04323,"{
+  ""demand_kg"": 20.16,
+  ""price_inr_per_kg"": 79.09,
+  ""cost_inr"": 1593.44
+}"
+S04324,"{
+  ""demand_kg"": 157.5,
+  ""price_inr_per_kg"": 65.78,
+  ""cost_inr"": 10372.5
+}"
+S04347,"{
+  ""demand_kg"": 10.08,
+  ""price_inr_per_kg"": 152.57,
+  ""cost_inr"": 154.32
+}"
+S04359,"{
+  ""demand_kg"": 10.1,
+  ""price_inr_per_kg"": 160.01,
+  ""cost_inr"": 161.61
+}"
+S04363,"{
+  ""demand_kg"": 152.4,
+  ""price_inr_per_kg"": 179.09,
+  ""cost_inr"": 27271.54
+}"
+S04378,"{
+  ""demand_kg"": 74.4,
+  ""price_inr_per_kg"": 432.63,
+  ""cost_inr"": 32180.0
+}"
+S04384,"{
+  ""demand_kg"": 15.3,
+  ""price_inr_per_kg"": 43.53,
+  ""cost_inr"": 66.66
+}"
+S04407,"{
+  ""demand_kg"": 2800.0,
+  ""price_inr_per_kg"": 65.73,
+  ""cost_inr"": 183420.0
+}"
+S04418,"{
+  ""demand_kg"": 11.8,
+  ""price_inr_per_kg"": 165.76,
+  ""cost_inr"": 1959.02
+}"
+S04420,"{
+  ""demand_kg"": 134.05,
+  ""price_inr_per_kg"": 161.98,
+  ""cost_inr"": 217.47
+}"
+S04424,"{
+  ""demand_kg"": 16.2,
+  ""price_inr_per_kg"": 159.59,
+  ""cost_inr"": 2586.04
+}"
+S04436,"{
+  ""demand_kg"": 137.5,
+  ""price_inr_per_kg"": 1563.06,
+  ""cost_inr"": 539.06
+}"
+S04467,"{
+  ""demand_kg"": 34.0,
+  ""price_inr_per_kg"": 40.63,
+  ""cost_inr"": 137.88
+}"
+S04493,"{
+  ""demand_kg"": 27.1,
+  ""price_inr_per_kg"": 68.96,
+  ""cost_inr"": 187.44
+}"
+S04504,"{
+  ""demand_kg"": 83.0,
+  ""price_inr_per_kg"": 51.79,
+  ""cost_inr"": 43.06
+}"
+S04518,"{
+  ""demand_kg"": 147.85,
+  ""price_inr_per_kg"": 268.61,
+  ""cost_inr"": 395.27
+}"
+S04547,"{
+  ""demand_kg"": 100.33,
+  ""price_inr_per_kg"": 106.13,
+  ""cost_inr"": 106.13
+}"
+S04562,"{
+  ""demand_kg"": 7.47,
+  ""price_inr_per_kg"": 46.63,
+  ""cost_inr"": 348.77
+}"
+S04575,"{
+  ""demand_kg"": 157.65,
+  ""price_inr_per_kg"": 253.72,
+  ""cost_inr"": 399.68
+}"
+S04581,"{
+  ""demand_kg"": 3.68,
+  ""price_inr_per_kg"": 93.02,
+  ""cost_inr"": 340.39
+}"
+S04622,"{
+  ""demand_kg"": 417.5,
+  ""price_inr_per_kg"": 166.77,
+  ""cost_inr"": 69550.0
+}"
+S04639,"{
+  ""demand_kg"": 144.0,
+  ""price_inr_per_kg"": 148.42,
+  ""cost_inr"": 21401.76
+}"
+S04643,"{
+  ""demand_kg"": 190.0,
+  ""price_inr_per_kg"": 148.94,
+  ""cost_inr"": 28500.6
+}"
+S04644,"{
+  ""demand_kg"": 237.5,
+  ""price_inr_per_kg"": 407.68,
+  ""cost_inr"": 96785.0
+}"
+S04655,"{
+  ""demand_kg"": 220.4,
+  ""price_inr_per_kg"": 98.52,
+  ""cost_inr"": 217.17
+}"
+S04658,"{
+  ""demand_kg"": 20.069,
+  ""price_inr_per_kg"": 36.70,
+  ""cost_inr"": 73.26
+}"
+S04669,"{
+  ""demand_kg"": 536.85,
+  ""price_inr_per_kg"": 391.55,
+  ""cost_inr"": 209999.99
+}"
+S04691,"{
+  ""demand_kg"": 10.5,
+  ""price_inr_per_kg"": 229.73,
+  ""cost_inr"": 241.13
+}"
+S04728,"{
+  ""demand_kg"": 12.765,
+  ""price_inr_per_kg"": 36.48,
+  ""cost_inr"": 47.02
+}"
+S04731,"{
+  ""demand_kg"": 153.51,
+  ""price_inr_per_kg"": 164.37,
+  ""cost_inr"": 25245.67
+}"
+S04733,"{
+  ""demand_kg"": 70.0,
+  ""price_inr_per_kg"": 36.22,
+  ""cost_inr"": 2534.4
+}"
+S04734,"{
+  ""demand_kg"": 810.75,
+  ""price_inr_per_kg"": 367.24,
+  ""cost_inr"": 298155.56
+}"
+S04808,"{
+  ""demand_kg"": 15.347,
+  ""price_inr_per_kg"": 50.88,
+  ""cost_inr"": 77.56
+}"
+S04831,"{
+  ""demand_kg"": 1400.0,
+  ""price_inr_per_kg"": 1576.0,
+  ""cost_inr"": 558400.0
+}"
+S04845,"{
+  ""demand_kg"": 2880.0,
+  ""price_inr_per_kg"": 68.28,
+  ""cost_inr"": 194688.0
+}"
+S04867,"{
+  ""demand_kg"": 330.0,
+  ""price_inr_per_kg"": 65.0,
+  ""cost_inr"": 21450.0
+}"
+S04911,"{
+  ""demand_kg"": 84.0,
+  ""price_inr_per_kg"": 98.15,
+  ""cost_inr"": 82.45
+}"
+S04924,"{
+  ""demand_kg"": 294.0,
+  ""price_inr_per_kg"": 65.6,
+  ""cost_inr"": 19296.0
+}"
+S04934,"{
+  ""demand_kg"": 972.6,
+  ""price_inr_per_kg"": 255.67,
+  ""cost_inr"": 248.17
+}"
+S04981,"{
+  ""demand_kg"": 265.0,
+  ""price_inr_per_kg"": 63.87,
+  ""cost_inr"": 16932.5
+}"
+S04995,"{
+  ""demand_kg"": 74.2,
+  ""price_inr_per_kg"": 381.14,
+  ""cost_inr"": 28280.44
+}"
+S05016,"{
+  ""demand_kg"": 80.0,
+  ""price_inr_per_kg"": 92.9,
+  ""cost_inr"": 74.48
+}"
+S05018,"{
+  ""demand_kg"": 10.15,
+  ""price_inr_per_kg"": 155.6,
+  ""cost_inr"": 158.04
+}"
+S05022,"{
+  ""demand_kg"": 12.2,
+  ""price_inr_per_kg"": 40.33,
+  ""cost_inr"": 48.96
+}"
+S05034,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 213.02,
+  ""cost_inr"": 2130.20
+}"
+S05057,"{
+  ""demand_kg"": 24.0,
+  ""price_inr_per_kg"": 26.15,
+  ""cost_inr"": 26.15
+}"
+S05076,"{
+  ""demand_kg"": 74.25,
+  ""price_inr_per_kg"": 29.37,
+  ""cost_inr"": 218.13
+}"
+S05092,"{
+  ""demand_kg"": 58.2,
+  ""price_inr_per_kg"": 430.28,
+  ""cost_inr"": 25036.48
+}"
+S05147,"{
+  ""demand_kg"": 11.8,
+  ""price_inr_per_kg"": 160.84,
+  ""cost_inr"": 189.62
+}"
+S05187,"{
+  ""demand_kg"": 82.5,
+  ""price_inr_per_kg"": 168.86,
+  ""cost_inr"": 13959.6
+}"
+S05191,"{
+  ""demand_kg"": 7.42,
+  ""price_inr_per_kg"": 35.24,
+  ""cost_inr"": 261.47
+}"
+S05192,"{
+  ""demand_kg"": 20.846,
+  ""price_inr_per_kg"": 274.12,
+  ""cost_inr"": 5718.07
+}"
+S05193,"{
+  ""demand_kg"": 40.82,
+  ""price_inr_per_kg"": 50.31,
+  ""cost_inr"": 20.56
+}"
+S05252,"{
+  ""demand_kg"": 234.8,
+  ""price_inr_per_kg"": 116.04,
+  ""cost_inr"": 27237.6
+}"
+S05271,"{
+  ""demand_kg"": 58.2,
+  ""price_inr_per_kg"": 419.73,
+  ""cost_inr"": 24450.04
+}"
+S05321,"{
+  ""demand_kg"": 26.05,
+  ""price_inr_per_kg"": 35.94,
+  ""cost_inr"": 35.87
+}"
+S05329,"{
+  ""demand_kg"": 94.29,
+  ""price_inr_per_kg"": 72.60,
+  ""cost_inr"": 68.51
+}"
+S05349,"{
+  ""demand_kg"": 83.0,
+  ""price_inr_per_kg"": 110.68,
+  ""cost_inr"": 9192.0
+}"
+S05382,"{
+  ""demand_kg"": 272.0,
+  ""price_inr_per_kg"": 161.18,
+  ""cost_inr"": 43428.8
+}"
+S05387,"{
+  ""demand_kg"": 51.5,
+  ""price_inr_per_kg"": 396.88,
+  ""cost_inr"": 20450.04
+}"
+S05390,"{
+  ""demand_kg"": 16.508,
+  ""price_inr_per_kg"": 66.32,
+  ""cost_inr"": 109.47
+}"
+S05393,"{
+  ""demand_kg"": 95.0,
+  ""price_inr_per_kg"": 153.97,
+  ""cost_inr"": 147.27
+}"
+S05396,"{
+  ""demand_kg"": 18.34,
+  ""price_inr_per_kg"": 36.97,
+  ""cost_inr"": 679.67
+}"
+S05414,"{
+  ""demand_kg"": 16.358,
+  ""price_inr_per_kg"": 31.18,
+  ""cost_inr"": 51.04
+}"
+S05415,"{
+  ""demand_kg"": 1442.0,
+  ""price_inr_per_kg"": 68.0,
+  ""cost_inr"": 970.0
+}"
+S05445,"{
+  ""demand_kg"": 41.4,
+  ""price_inr_per_kg"": 156.17,
+  ""cost_inr"": 6459.64
+}"
+S05464,"{
+  ""demand_kg"": 2000.0,
+  ""price_inr_per_kg"": 70.79,
+  ""cost_inr"": 141580.0
+}"
+S05474,"{
+  ""demand_kg"": 12.859,
+  ""price_inr_per_kg"": 49.70,
+  ""cost_inr"": 63.78
+}"
+S05480,"{
+  ""demand_kg"": 11.72,
+  ""price_inr_per_kg"": 156.4,
+  ""cost_inr"": 1835.04
+}"
+S05483,"{
+  ""demand_kg"": 16.074,
+  ""price_inr_per_kg"": 33.77,
+  ""cost_inr"": 54.22
+}"
+S05487,"{
+  ""demand_kg"": 22.598,
+  ""price_inr_per_kg"": 45.95,
+  ""cost_inr"": 1049.95
+}"
+S05521,"{
+  ""demand_kg"": 147.0,
+  ""price_inr_per_kg"": 69.15,
+  ""cost_inr"": 101.64
+}"
+S05526,"{
+  ""demand_kg"": 22.4,
+  ""price_inr_per_kg"": 32.45,
+  ""cost_inr"": 725.6
+}"
+S05529,"{
+  ""demand_kg"": 105.8125,
+  ""price_inr_per_kg"": 48.68,
+  ""cost_inr"": 51.5625
+}"
+S05564,"{
+  ""demand_kg"": 16.155,
+  ""price_inr_per_kg"": 50.28,
+  ""cost_inr"": 49.27
+}"
+S05570,"{
+  ""demand_kg"": 15.726,
+  ""price_inr_per_kg"": 47.88,
+  ""cost_inr"": 48.63
+}"
+S05571,"{
+  ""demand_kg"": 192.0,
+  ""price_inr_per_kg"": 270.9,
+  ""cost_inr"": 519.28
+}"
+S05577,"{
+  ""demand_kg"": 11.3,
+  ""price_inr_per_kg"": 371.46,
+  ""cost_inr"": 4203.04
+}"
+S05595,"{
+  ""demand_kg"": 18.52,
+  ""price_inr_per_kg"": 51.37,
+  ""cost_inr"": 95.23
+}"
+S05604,"{
+  ""demand_kg"": 91.0,
+  ""price_inr_per_kg"": 112.34,
+  ""cost_inr"": 102.34
+}"
+S05617,"{
+  ""demand_kg"": 95.84,
+  ""price_inr_per_kg"": 88.38,
+  ""cost_inr"": 8461.65
+}"
+S05637,"{
+  ""demand_kg"": 15.025,
+  ""price_inr_per_kg"": 47.23,
+  ""cost_inr"": 46.55
+}"
+S05724,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 143.01,
+  ""cost_inr"": 14301.0
+}"
+S05727,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 166.81,
+  ""cost_inr"": 1668.10
+}"
+S05754,"{
+  ""demand_kg"": 18.792,
+  ""price_inr_per_kg"": 35.92,
+  ""cost_inr"": 67.44
+}"
+S05766,"{
+  ""demand_kg"": 51.75,
+  ""price_inr_per_kg"": 144.58,
+  ""cost_inr"": 7483.07
+}"
+S05781,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 168.06,
+  ""cost_inr"": 168.06
+}"
+S05835,"{
+  ""demand_kg"": 17.055,
+  ""price_inr_per_kg"": 40.74,
+  ""cost_inr"": 69.47
+}"
+S05842,"{
+  ""demand_kg"": 25.6,
+  ""price_inr_per_kg"": 39.33,
+  ""cost_inr"": 1006.57
+}"
+S05865,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 188.29,
+  ""cost_inr"": 18829.0
+}"
+S05882,"{
+  ""demand_kg"": 12.94,
+  ""price_inr_per_kg"": 43.31,
+  ""cost_inr"": 56.04
+}"
+S05900,"{
+  ""demand_kg"": 29.847,
+  ""price_inr_per_kg"": 62.69,
+  ""cost_inr"": 1872.07
+}"
+S05922,"{
+  ""demand_kg"": 11.614,
+  ""price_inr_per_kg"": 158.37,
+  ""cost_inr"": 1839.99
+}"
+S05938,"{
+  ""demand_kg"": 22.0,
+  ""price_inr_per_kg"": 269.24,
+  ""cost_inr"": 594.51
+}"
+S05941,"{
+  ""demand_kg"": 54.0,
+  ""price_inr_per_kg"": 34.81,
+  ""cost_inr"": 18.78
+}"
+S05948,"{
+  ""demand_kg"": 1.49,
+  ""price_inr_per_kg"": 31.93,
+  ""cost_inr"": 47.38
+}"
+S05961,"{
+  ""demand_kg"": 497.5,
+  ""price_inr_per_kg"": 363.91,
+  ""cost_inr"": 181010.49
+}"
+S05971,"{
+  ""demand_kg"": 16.32,
+  ""price_inr_per_kg"": 48.46,
+  ""cost_inr"": 792.04
+}"
+S05977,"{
+  ""demand_kg"": 17.55,
+  ""price_inr_per_kg"": 438.96,
+  ""cost_inr"": 7699.54
+}"
+S05983,"{
+  ""demand_kg"": 89.0,
+  ""price_inr_per_kg"": 166.18,
+  ""cost_inr"": 14873.88
+}"
+S06020,"{
+  ""demand_kg"": 37.5,
+  ""price_inr_per_kg"": 51.77,
+  ""cost_inr"": 194.25
+}"
+S06024,"{
+  ""demand_kg"": 665.5,
+  ""price_inr_per_kg"": 141.47,
+  ""cost_inr"": 94093.54
+}"
+S06030,"{
+  ""demand_kg"": 1.503,
+  ""price_inr_per_kg"": 100.33,
+  ""cost_inr"": 145.99
+}"
+S06032,"{
+  ""demand_kg"": 15.861,
+  ""price_inr_per_kg"": 48.6,
+  ""cost_inr"": 49.51
+}"
+S06087,"{
+  ""demand_kg"": 1375,
+  ""price_inr_per_kg"": 1373.16,
+  ""cost_inr"": 1600.0
+}"
+S06105,"{
+  ""demand_kg"": 10.38,
+  ""price_inr_per_kg"": 40.91,
+  ""cost_inr"": 421.07
+}"
+S06106,"{
+  ""demand_kg"": 228.6,
+  ""price_inr_per_kg"": 119.22,
+  ""cost_inr"": 27248.44
+}"
+S06123,"{
+  ""demand_kg"": 42.0,
+  ""price_inr_per_kg"": 36.21,
+  ""cost_inr"": 151.34
+}"
+S06153,"{
+  ""demand_kg"": 59.8,
+  ""price_inr_per_kg"": 1553.76,
+  ""cost_inr"": 93620.4
+}"
+S06186,"{
+  ""demand_kg"": 39.8,
+  ""price_inr_per_kg"": 165.57,
+  ""cost_inr"": 65.84
+}"
+S06201,"{
+  ""demand_kg"": 192.0,
+  ""price_inr_per_kg"": 249.56,
+  ""cost_inr"": 480.0
+}"
+S06218,"{
+  ""demand_kg"": 11.84,
+  ""price_inr_per_kg"": 35.77,
+  ""cost_inr"": 42.17
+}"
+S06226,"{
+  ""demand_kg"": 285.0,
+  ""price_inr_per_kg"": 249.16,
+  ""cost_inr"": 71000.0
+}"
+S06232,"{
+  ""demand_kg"": 37.2,
+  ""price_inr_per_kg"": 35.37,
+  ""cost_inr"": 131.47
+}"
+S06235,"{
+  ""demand_kg"": 2070.5,
+  ""price_inr_per_kg"": 282.47,
+  ""cost_inr"": 584938.5
+}"
+S06268,"{
+  ""demand_kg"": 15.86,
+  ""price_inr_per_kg"": 55.19,
+  ""cost_inr"": 874.54
+}"
+S06275,"{
+  ""demand_kg"": 18.57,
+  ""price_inr_per_kg"": 48.89,
+  ""cost_inr"": 91.93
+}"
+S06284,"{
+  ""demand_kg"": 738.63,
+  ""price_inr_per_kg"": 276.17,
+  ""cost_inr"": 204545.59
+}"
+S06312,"{
+  ""demand_kg"": 43.4,
+  ""price_inr_per_kg"": 38.85,
+  ""cost_inr"": 167.76
+}"
+S06340,"{
+  ""demand_kg"": 1.379,
+  ""price_inr_per_kg"": 32.84,
+  ""cost_inr"": 44.92
+}"
+S06342,"{
+  ""demand_kg"": 35.7,
+  ""price_inr_per_kg"": 53.41,
+  ""cost_inr"": 190.56
+}"
+S06344,"{
+  ""demand_kg"": 74.8,
+  ""price_inr_per_kg"": 105.27,
+  ""cost_inr"": 78.68
+}"
+S06346,"{
+  ""demand_kg"": 336.0,
+  ""price_inr_per_kg"": 49.19,
+  ""cost_inr"": 16536.0
+}"
+S06373,"{
+  ""demand_kg"": 12.358,
+  ""price_inr_per_kg"": 43.14,
+  ""cost_inr"": 533.00
+}"
+S06377,"{
+  ""demand_kg"": 12.325,
+  ""price_inr_per_kg"": 39.26,
+  ""cost_inr"": 48.37
+}"
+S06379,"{
+  ""demand_kg"": 87.5,
+  ""price_inr_per_kg"": 97.23,
+  ""cost_inr"": 85.06
+}"
+S06403,"{
+  ""demand_kg"": 115.8,
+  ""price_inr_per_kg"": 174.18,
+  ""cost_inr"": 199.62
+}"
+S06409,"{
+  ""demand_kg"": 243.72,
+  ""price_inr_per_kg"": 88.31,
+  ""cost_inr"": 21535.67
+}"
+S06478,"{
+  ""demand_kg"": 60.0,
+  ""price_inr_per_kg"": 100.75,
+  ""cost_inr"": 60450.0
+}"
+S06489,"{
+  ""demand_kg"": 20.17,
+  ""price_inr_per_kg"": 167.39,
+  ""cost_inr"": 3372.13
+}"
+S06511,"{
+  ""demand_kg"": 15.982,
+  ""price_inr_per_kg"": 42.8,
+  ""cost_inr"": 68.07
+}"
+S06516,"{
+  ""demand_kg"": 274.0,
+  ""price_inr_per_kg"": 69.77,
+  ""cost_inr"": 19093.0
+}"
+S06573,"{
+  ""demand_kg"": 525.0,
+  ""price_inr_per_kg"": 45.98,
+  ""cost_inr"": 24187.5
+}"
+S06579,"{
+  ""demand_kg"": 17.5,
+  ""price_inr_per_kg"": 150.77,
+  ""cost_inr"": 26.27
+}"
+S06599,"{
+  ""demand_kg"": 27.6,
+  ""price_inr_per_kg"": 48.3,
+  ""cost_inr"": 13.1
+}"
+S06603,"{
+  ""demand_kg"": 18.36,
+  ""price_inr_per_kg"": 55.36,
+  ""cost_inr"": 1017.04
+}"
+S06607,"{
+  ""demand_kg"": 16.168,
+  ""price_inr_per_kg"": 43.7,
+  ""cost_inr"": 56.38
+}"
+S06622,"{
+  ""demand_kg"": 316.8,
+  ""price_inr_per_kg"": 72.13,
+  ""cost_inr"": 22648.84
+}"
+S06626,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 46.41,
+  ""cost_inr"": 46.41
+}"
+S06631,"{
+  ""demand_kg"": 132.0,
+  ""price_inr_per_kg"": 72.87,
+  ""cost_inr"": 961.26
+}"
+S06689,"{
+  ""demand_kg"": 20.585,
+  ""price_inr_per_kg"": 32.46,
+  ""cost_inr"": 66.88
+}"
+S06703,"{
+  ""demand_kg"": 51.75,
+  ""price_inr_per_kg"": 34.44,
+  ""cost_inr"": 1785.06
+}"
+S06714,"{
+  ""demand_kg"": 10.24,
+  ""price_inr_per_kg"": 191.86,
+  ""cost_inr"": 198.97
+}"
+S06730,"{
+  ""demand_kg"": 15.25,
+  ""price_inr_per_kg"": 33.71,
+  ""cost_inr"": 515.07
+}"
+S06731,"{
+  ""demand_kg"": 497.5,
+  ""price_inr_per_kg"": 393.17,
+  ""cost_inr"": 195762.5
+}"
+S06732,"{
+  ""demand_kg"": 68.0,
+  ""price_inr_per_kg"": 36.63,
+  ""cost_inr"": 248.88
+}"
+S06737,"{
+  ""demand_kg"": 8.866,
+  ""price_inr_per_kg"": 150.37,
+  ""cost_inr"": 133.14
+}"
+S06741,"{
+  ""demand_kg"": 100.4,
+  ""price_inr_per_kg"": 44.52,
+  ""cost_inr"": 445.2
+}"
+S06777,"{
+  ""demand_kg"": 152.5,
+  ""price_inr_per_kg"": 64.58,
+  ""cost_inr"": 9860.0
+}"
+S06779,"{
+  ""demand_kg"": 59.2,
+  ""price_inr_per_kg"": 1562.56,
+  ""cost_inr"": 932.0
+}"
+S06797,"{
+  ""demand_kg"": 1250.0,
+  ""price_inr_per_kg"": 111.40,
+  ""cost_inr"": 139375.0
+}"
+S06806,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 170.26,
+  ""cost_inr"": 1702.6
+}"
+S06831,"{
+  ""demand_kg"": 2.866,
+  ""price_inr_per_kg"": 50.56,
+  ""cost_inr"": 28.80
+}"
+S06848,"{
+  ""demand_kg"": 38.18,
+  ""price_inr_per_kg"": 264.87,
+  ""cost_inr"": 10085.64
+}"
+S06857,"{
+  ""demand_kg"": 10.1,
+  ""price_inr_per_kg"": 384.09,
+  ""cost_inr"": 391.66
+}"
+S06866,"{
+  ""demand_kg"": 158.5,
+  ""price_inr_per_kg"": 138.95,
+  ""cost_inr"": 21843.05
+}"
+S06869,"{
+  ""demand_kg"": 290.0,
+  ""price_inr_per_kg"": 163.47,
+  ""cost_inr"": 47406.3
+}"
+S06889,"{
+  ""demand_kg"": 28.08,
+  ""price_inr_per_kg"": 207.18,
+  ""cost_inr"": 581.07
+}"
+S06937,"{
+  ""demand_kg"": 27.1,
+  ""price_inr_per_kg"": 68.41,
+  ""cost_inr"": 185.44
+}"
+S06946,"{
+  ""demand_kg"": 37.35,
+  ""price_inr_per_kg"": 179.24,
+  ""cost_inr"": 669.47
+}"
+S06948,"{
+  ""demand_kg"": 380.0,
+  ""price_inr_per_kg"": 66.64,
+  ""cost_inr"": 25296.0
+}"
+S06961,"{
+  ""demand_kg"": 1038.5,
+  ""price_inr_per_kg"": 47.72,
+  ""cost_inr"": 49.58
+}"
+S06970,"{
+  ""demand_kg"": 20.95,
+  ""price_inr_per_kg"": 46.96,
+  ""cost_inr"": 98.77
+}"
+S06986,"{
+  ""demand_kg"": 13.399,
+  ""price_inr_per_kg"": 41.23,
+  ""cost_inr"": 55.27
+}"
+S07046,"{
+  ""demand_kg"": 139.8,
+  ""price_inr_per_kg"": 165.71,
+  ""cost_inr"": 231.86
+}"
+S07080,"{
+  ""demand_kg"": 14.637,
+  ""price_inr_per_kg"": 36.34,
+  ""cost_inr"": 55.21
+}"
+S07081,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 42.31,
+  ""cost_inr"": 42.31
+}"
+S07087,"{
+  ""demand_kg"": 1458.0,
+  ""price_inr_per_kg"": 218.47,
+  ""cost_inr"": 316.06
+}"
+S07090,"{
+  ""demand_kg"": 126.0,
+  ""price_inr_per_kg"": 238.44,
+  ""cost_inr"": 302.26
+}"
+S07100,"{
+  ""demand_kg"": 10.592,
+  ""price_inr_per_kg"": 80.27,
+  ""cost_inr"": 84.76
+}"
+S07109,"{
+  ""demand_kg"": 13.19,
+  ""price_inr_per_kg"": 50.56,
+  ""cost_inr"": 66.07
+}"
+S07144,"{
+  ""demand_kg"": 9.525,
+  ""price_inr_per_kg"": 52.31,
+  ""cost_inr"": 49.83
+}"
+S07176,"{
+  ""demand_kg"": 958.66,
+  ""price_inr_per_kg"": 249.95,
+  ""cost_inr"": 239.99
+}"
+S07180,"{
+  ""demand_kg"": 73.0,
+  ""price_inr_per_kg"": 40.88,
+  ""cost_inr"": 297.64
+}"
+S07193,"{
+  ""demand_kg"": 23.75,
+  ""price_inr_per_kg"": 33.98,
+  ""cost_inr"": 80.78
+}"
+S07238,"{
+  ""demand_kg"": 156.2,
+  ""price_inr_per_kg"": 89.37,
+  ""cost_inr"": 139.62
+}"
+S07241,"{
+  ""demand_kg"": 15.8,
+  ""price_inr_per_kg"": 43.41,
+  ""cost_inr"": 68.52
+}"
+S07258,"{
+  ""demand_kg"": 10.38,
+  ""price_inr_per_kg"": 54.07,
+  ""cost_inr"": 55.83
+}"
+S07271,"{
+  ""demand_kg"": 75.25,
+  ""price_inr_per_kg"": 91.20,
+  ""cost_inr"": 68.62
+}"
+S07279,"{
+  ""demand_kg"": 435,
+  ""price_inr_per_kg"": 92.51,
+  ""cost_inr"": 40273.64
+}"
+S07280,"{
+  ""demand_kg"": 70.6,
+  ""price_inr_per_kg"": 32.74,
+  ""cost_inr"": 2304.04
+}"
+S07297,"{
+  ""demand_kg"": 58.0,
+  ""price_inr_per_kg"": 415.4,
+  ""cost_inr"": 24100.0
+}"
+S07302,"{
+  ""demand_kg"": 96.81,
+  ""price_inr_per_kg"": 85.21,
+  ""cost_inr"": 82.37
+}"
+S07329,"{
+  ""demand_kg"": 39.4,
+  ""price_inr_per_kg"": 162.72,
+  ""cost_inr"": 641.26
+}"
+S07347,"{
+  ""demand_kg"": 42.3,
+  ""price_inr_per_kg"": 197.83,
+  ""cost_inr"": 8379.67
+}"
+S07353,"{
+  ""demand_kg"": 11.8,
+  ""price_inr_per_kg"": 407.8,
+  ""cost_inr"": 479.6
+}"
+S07360,"{
+  ""demand_kg"": 1470.0,
+  ""price_inr_per_kg"": 247.02,
+  ""cost_inr"": 359.11
+}"
+S07364,"{
+  ""demand_kg"": 2850,
+  ""price_inr_per_kg"": 62.83,
+  ""cost_inr"": 179000.0
+}"
+S07365,"{
+  ""demand_kg"": 14.363,
+  ""price_inr_per_kg"": 35.81,
+  ""cost_inr"": 51.47
+}"
+S07380,"{
+  ""demand_kg"": 7.14,
+  ""price_inr_per_kg"": 30.59,
+  ""cost_inr"": 219.47
+}"
+S07397,"{
+  ""demand_kg"": 776.5,
+  ""price_inr_per_kg"": 272.59,
+  ""cost_inr"": 210435.55
+}"
+S07407,"{
+  ""demand_kg"": 113.0,
+  ""price_inr_per_kg"": 34.9,
+  ""cost_inr"": 39.01
+}"
+S07437,"{
+  ""demand_kg"": 16.8,
+  ""price_inr_per_kg"": 32.98,
+  ""cost_inr"": 55.99
+}"
+S07438,"{
+  ""demand_kg"": 15.27,
+  ""price_inr_per_kg"": 47.54,
+  ""cost_inr"": 72.68
+}"
+S07474,"{
+  ""demand_kg"": 123.45,
+  ""price_inr_per_kg"": 44.88,
+  ""cost_inr"": 5542.54
+}"
+S07494,"{
+  ""demand_kg"": 22.74,
+  ""price_inr_per_kg"": 32.19,
+  ""cost_inr"": 73.27
+}"
+S07505,"{
+  ""demand_kg"": 152.4,
+  ""price_inr_per_kg"": 204.17,
+  ""cost_inr"": 31104.0
+}"
+S07506,"{
+  ""demand_kg"": 1092.0,
+  ""price_inr_per_kg"": 48.67,
+  ""cost_inr"": 531.48
+}"
+S07513,"{
+  ""demand_kg"": 517.5,
+  ""price_inr_per_kg"": 41.79,
+  ""cost_inr"": 21600.0
+}"
+S07530,"{
+  ""demand_kg"": 14.189,
+  ""price_inr_per_kg"": 34.91,
+  ""cost_inr"": 49.48
+}"
+S07543,"{
+  ""demand_kg"": 67.1,
+  ""price_inr_per_kg"": 38.62,
+  ""cost_inr"": 259.47
+}"
+S07567,"{
+  ""demand_kg"": 571.5,
+  ""price_inr_per_kg"": 431.27,
+  ""cost_inr"": 246583.5
+}"
+S07598,"{
+  ""demand_kg"": 58.2,
+  ""price_inr_per_kg"": 425.7,
+  ""cost_inr"": 24850.44
+}"
+S07602,"{
+  ""demand_kg"": 10.2,
+  ""price_inr_per_kg"": 241.36,
+  ""cost_inr"": 247.06
+}"
+S07632,"{
+  ""demand_kg"": 11.108,
+  ""price_inr_per_kg"": 33.56,
+  ""cost_inr"": 37.00
+}"
+S07646,"{
+  ""demand_kg"": 475.5,
+  ""price_inr_per_kg"": 170.44,
+  ""cost_inr"": 811.04
+}"
+S07648,"{
+  ""demand_kg"": 23.85,
+  ""price_inr_per_kg"": 46.44,
+  ""cost_inr"": 1109.16
+}"
+S07697,"{
+  ""demand_kg"": 42.22,
+  ""price_inr_per_kg"": 194.84,
+  ""cost_inr"": 8234.56
+}"
+S07730,"{
+  ""demand_kg"": 158.0,
+  ""price_inr_per_kg"": 138.61,
+  ""cost_inr"": 21913.08
+}"
+S07737,"{
+  ""demand_kg"": 37.12,
+  ""price_inr_per_kg"": 118.2,
+  ""cost_inr"": 439.54
+}"
+S07751,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 160.91,
+  ""cost_inr"": 160.91
+}"
+S07765,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 54.13,
+  ""cost_inr"": 54.13
+}"
+S07783,"{
+  ""demand_kg"": 15.07,
+  ""price_inr_per_kg"": 43.44,
+  ""cost_inr"": 65.49
+}"
+S07786,"{
+  ""demand_kg"": 7.07,
+  ""price_inr_per_kg"": 50.76,
+  ""cost_inr"": 35.79
+}"
+S07787,"{
+  ""demand_kg"": 10.24,
+  ""price_inr_per_kg"": 47.92,
+  ""cost_inr"": 491.57
+}"
+S07802,"{
+  ""demand_kg"": 2.539,
+  ""price_inr_per_kg"": 84.41,
+  ""cost_inr"": 214.41
+}"
+S07866,"{
+  ""demand_kg"": 18.3,
+  ""price_inr_per_kg"": 49.03,
+  ""cost_inr"": 91.67
+}"
+S07889,"{
+  ""demand_kg"": 12.25,
+  ""price_inr_per_kg"": 158.29,
+  ""cost_inr"": 1938.47
+}"
+S07894,"{
+  ""demand_kg"": 10.45,
+  ""price_inr_per_kg"": 243.09,
+  ""cost_inr"": 2534.67
+}"
+S07906,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 46.24,
+  ""cost_inr"": 46.24
+}"
+S07917,"{
+  ""demand_kg"": 66.35,
+  ""price_inr_per_kg"": 227.02,
+  ""cost_inr"": 15058.37
+}"
+S07943,"{
+  ""demand_kg"": 152.35,
+  ""price_inr_per_kg"": 235.25,
+  ""cost_inr"": 358.32
+}"
+S07948,"{
+  ""demand_kg"": 584.8,
+  ""price_inr_per_kg"": 52.22,
+  ""cost_inr"": 305.44
+}"
+S08006,"{
+  ""demand_kg"": 68.44,
+  ""price_inr_per_kg"": 412.06,
+  ""cost_inr"": 28200.00
+}"
+S08012,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 181.04,
+  ""cost_inr"": 1810.4
+}"
+S08058,"{
+  ""demand_kg"": 658.0,
+  ""price_inr_per_kg"": 449.25,
+  ""cost_inr"": 295830.0
+}"
+S08064,"{
+  ""demand_kg"": 43.264,
+  ""price_inr_per_kg"": 68.46,
+  ""cost_inr"": 29.605
+}"
+S08084,"{
+  ""demand_kg"": 17.433,
+  ""price_inr_per_kg"": 35.38,
+  ""cost_inr"": 617.36
+}"
+S08093,"{
+  ""demand_kg"": 33.6,
+  ""price_inr_per_kg"": 46.57,
+  ""cost_inr"": 158.28
+}"
+S08098,"{
+  ""demand_kg"": 49.8,
+  ""price_inr_per_kg"": 180.02,
+  ""cost_inr"": 8963.58
+}"
+S08102,"{
+  ""demand_kg"": 540.15,
+  ""price_inr_per_kg"": 37.85,
+  ""cost_inr"": 20500.07
+}"
+S08108,"{
+  ""demand_kg"": 190,
+  ""price_inr_per_kg"": 50.59,
+  ""cost_inr"": 9612.1
+}"
+S08119,"{
+  ""demand_kg"": 152.0,
+  ""price_inr_per_kg"": 245.37,
+  ""cost_inr"": 373.16
+}"
+S08126,"{
+  ""demand_kg"": 112.0,
+  ""price_inr_per_kg"": 36.41,
+  ""cost_inr"": 408.48
+}"
+S08184,"{
+  ""demand_kg"": 37.8,
+  ""price_inr_per_kg"": 154.19,
+  ""cost_inr"": 58.06
+}"
+S08189,"{
+  ""demand_kg"": 10.7,
+  ""price_inr_per_kg"": 175.37,
+  ""cost_inr"": 187.17
+}"
+S08215,"{
+  ""demand_kg"": 9.47,
+  ""price_inr_per_kg"": 52.34,
+  ""cost_inr"": 49.56
+}"
+S08230,"{
+  ""demand_kg"": 43.4,
+  ""price_inr_per_kg"": 37.34,
+  ""cost_inr"": 162.12
+}"
+S08232,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 220.44,
+  ""cost_inr"": 220.44
+}"
+S08236,"{
+  ""demand_kg"": 294.08,
+  ""price_inr_per_kg"": 68.22,
+  ""cost_inr"": 199.76
+}"
+S08242,"{
+  ""demand_kg"": 26.4,
+  ""price_inr_per_kg"": 32.97,
+  ""cost_inr"": 86.94
+}"
+S08339,"{
+  ""demand_kg"": 11.5,
+  ""price_inr_per_kg"": 42.95,
+  ""cost_inr"": 49.67
+}"
+S08367,"{
+  ""demand_kg"": 840,
+  ""price_inr_per_kg"": 94.96,
+  ""cost_inr"": 79790.4
+}"
+S08381,"{
+  ""demand_kg"": 60.9,
+  ""price_inr_per_kg"": 390.76,
+  ""cost_inr"": 23779.04
+}"
+S08383,"{
+  ""demand_kg"": 153.4,
+  ""price_inr_per_kg"": 140.27,
+  ""cost_inr"": 215.08
+}"
+S08404,"{
+  ""demand_kg"": 31.72,
+  ""price_inr_per_kg"": 50.65,
+  ""cost_inr"": 159.99
+}"
+S08447,"{
+  ""demand_kg"": 33.48,
+  ""price_inr_per_kg"": 164.17,
+  ""cost_inr"": 5492.04
+}"
+S08452,"{
+  ""demand_kg"": 12.764,
+  ""price_inr_per_kg"": 35.93,
+  ""cost_inr"": 39.27
+}"
+S08454,"{
+  ""demand_kg"": 110.0,
+  ""price_inr_per_kg"": 31.94,
+  ""cost_inr"": 34.99
+}"
+S08462,"{
+  ""demand_kg"": 10.01,
+  ""price_inr_per_kg"": 162.28,
+  ""cost_inr"": 162.28
+}"
+S08468,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 86.08,
+  ""cost_inr"": 860.80
+}"
+S08492,"{
+  ""demand_kg"": 3465.0,
+  ""price_inr_per_kg"": 68.13,
+  ""cost_inr"": 236175.33
+}"
+S08508,"{
+  ""demand_kg"": 18.6,
+  ""price_inr_per_kg"": 46.7,
+  ""cost_inr"": 868.26
+}"
+S08518,"{
+  ""demand_kg"": 16.882,
+  ""price_inr_per_kg"": 47.56,
+  ""cost_inr"": 80.45
+}"
+S08538,"{
+  ""demand_kg"": 41.666,
+  ""price_inr_per_kg"": 165.73,
+  ""cost_inr"": 69.00
+}"
+S08541,"{
+  ""demand_kg"": 3.42,
+  ""price_inr_per_kg"": 46.2,
+  ""cost_inr"": 158.02
+}"
+S08545,"{
+  ""demand_kg"": 10.38,
+  ""price_inr_per_kg"": 50.88,
+  ""cost_inr"": 52.24
+}"
+S08550,"{
+  ""demand_kg"": 15.028,
+  ""price_inr_per_kg"": 44.39,
+  ""cost_inr"": 66.67
+}"
+S08572,"{
+  ""demand_kg"": 14.33,
+  ""price_inr_per_kg"": 374.21,
+  ""cost_inr"": 5370.04
+}"
+S08584,"{
+  ""demand_kg"": 19.923,
+  ""price_inr_per_kg"": 40.58,
+  ""cost_inr"": 80.84
+}"
+S08587,"{
+  ""demand_kg"": 10.35,
+  ""price_inr_per_kg"": 45.51,
+  ""cost_inr"": 47.10
+}"
+S08606,"{
+  ""demand_kg"": 304.0,
+  ""price_inr_per_kg"": 69.31,
+  ""cost_inr"": 20888.44
+}"
+S08623,"{
+  ""demand_kg"": 10.023,
+  ""price_inr_per_kg"": 232.45,
+  ""cost_inr"": 232.26
+}"
+S08628,"{
+  ""demand_kg"": 12.886,
+  ""price_inr_per_kg"": 45.06,
+  ""cost_inr"": 58.04
+}"
+S08631,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 37.33,
+  ""cost_inr"": 37.33
+}"
+S08641,"{
+  ""demand_kg"": 40.5,
+  ""price_inr_per_kg"": 46.22,
+  ""cost_inr"": 187.34
+}"
+S08654,"{
+  ""demand_kg"": 236.0,
+  ""price_inr_per_kg"": 111.02,
+  ""cost_inr"": 26198.12
+}"
+S08665,"{
+  ""demand_kg"": 242.4,
+  ""price_inr_per_kg"": 105.33,
+  ""cost_inr"": 25537.56
+}"
+S08698,"{
+  ""demand_kg"": 18.0,
+  ""price_inr_per_kg"": 35.05,
+  ""cost_inr"": 63.09
+}"
+S08701,"{
+  ""demand_kg"": 11.2,
+  ""price_inr_per_kg"": 160.02,
+  ""cost_inr"": 179.21
+}"
+S08728,"{
+  ""demand_kg"": 118.5,
+  ""price_inr_per_kg"": 88.12,
+  ""cost_inr"": 104.41
+}"
+S08748,"{
+  ""demand_kg"": 256.0,
+  ""price_inr_per_kg"": 151.85,
+  ""cost_inr"": 38824.0
+}"
+S08766,"{
+  ""demand_kg"": 110.0,
+  ""price_inr_per_kg"": 164.35,
+  ""cost_inr"": 180.0
+}"
+S08775,"{
+  ""demand_kg"": 12.4,
+  ""price_inr_per_kg"": 70.55,
+  ""cost_inr"": 86.44
+}"
+S08781,"{
+  ""demand_kg"": 93.0,
+  ""price_inr_per_kg"": 156.53,
+  ""cost_inr"": 147.18
+}"
+S08790,"{
+  ""demand_kg"": 112.5,
+  ""price_inr_per_kg"": 143.58,
+  ""cost_inr"": 16050.0
+}"
+S08811,"{
+  ""demand_kg"": 19.43,
+  ""price_inr_per_kg"": 402.42,
+  ""cost_inr"": 7820.58
+}"
+S08830,"{
+  ""demand_kg"": 14.0,
+  ""price_inr_per_kg"": 14345.86,
+  ""cost_inr"": 52000.0
+}"
+S08866,"{
+  ""demand_kg"": 204.5,
+  ""price_inr_per_kg"": 230.99,
+  ""cost_inr"": 47188.57
+}"
+S08874,"{
+  ""demand_kg"": 1.497,
+  ""price_inr_per_kg"": 78.18,
+  ""cost_inr"": 117.00
+}"
+S08883,"{
+  ""demand_kg"": 255.0,
+  ""price_inr_per_kg"": 36.83,
+  ""cost_inr"": 9384.0
+}"
+S08948,"{
+  ""demand_kg"": 18.3,
+  ""price_inr_per_kg"": 37.25,
+  ""cost_inr"": 68.17
+}"
+S08965,"{
+  ""demand_kg"": 358.2,
+  ""price_inr_per_kg"": 159.52,
+  ""cost_inr"": 57140.48
+}"
+S08969,"{
+  ""demand_kg"": 26.836,
+  ""price_inr_per_kg"": 76.94,
+  ""cost_inr"": 20.60
+}"
+S08995,"{
+  ""demand_kg"": 14.25,
+  ""price_inr_per_kg"": 189.10,
+  ""cost_inr"": 2693.54
+}"
+S09052,"{
+  ""demand_kg"": 2055.5,
+  ""price_inr_per_kg"": 44.98,
+  ""cost_inr"": 92472.05
+}"
+S09089,"{
+  ""demand_kg"": 480.0,
+  ""price_inr_per_kg"": 128.65,
+  ""cost_inr"": 61968.0
+}"
+S09092,"{
+  ""demand_kg"": 336.0,
+  ""price_inr_per_kg"": 50.46,
+  ""cost_inr"": 17016.0
+}"
+S09100,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 163.55,
+  ""cost_inr"": 163.55
+}"
+S09111,"{
+  ""demand_kg"": 645.75,
+  ""price_inr_per_kg"": 413.58,
+  ""cost_inr"": 266888.47
+}"
+S09118,"{
+  ""demand_kg"": 7.5,
+  ""price_inr_per_kg"": 377.57,
+  ""cost_inr"": 2850.07
+}"
+S09122,"{
+  ""demand_kg"": 7.415,
+  ""price_inr_per_kg"": 46.28,
+  ""cost_inr"": 44.37
+}"
+S09132,"{
+  ""demand_kg"": 28.0,
+  ""price_inr_per_kg"": 41.17,
+  ""cost_inr"": 116.0
+}"
+S09146,"{
+  ""demand_kg"": 132.0,
+  ""price_inr_per_kg"": 69.19,
+  ""cost_inr"": 9129.6
+}"
+S09150,"{
+  ""demand_kg"": 7.09,
+  ""price_inr_per_kg"": 34.58,
+  ""cost_inr"": 245.02
+}"
+S09175,"{
+  ""demand_kg"": 91.0,
+  ""price_inr_per_kg"": 90.82,
+  ""cost_inr"": 82.46
+}"
+S09218,"{
+  ""demand_kg"": 46.8,
+  ""price_inr_per_kg"": 92.6,
+  ""cost_inr"": 43.29
+}"
+S09221,"{
+  ""demand_kg"": 15.28,
+  ""price_inr_per_kg"": 45.71,
+  ""cost_inr"": 700.00
+}"
+S09238,"{
+  ""demand_kg"": 112.0,
+  ""price_inr_per_kg"": 32.84,
+  ""cost_inr"": 369.6
+}"
+S09240,"{
+  ""demand_kg"": 22.8,
+  ""price_inr_per_kg"": 37.12,
+  ""cost_inr"": 84.54
+}"
+S09247,"{
+  ""demand_kg"": 6.525,
+  ""price_inr_per_kg"": 400.18,
+  ""cost_inr"": 2605.05
+}"
+S09248,"{
+  ""demand_kg"": 10.24,
+  ""price_inr_per_kg"": 159.35,
+  ""cost_inr"": 1633.07
+}"
+S09263,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 34.36,
+  ""cost_inr"": 343.6
+}"
+S09275,"{
+  ""demand_kg"": 1.335,
+  ""price_inr_per_kg"": 149.45,
+  ""cost_inr"": 199.68
+}"
+S09297,"{
+  ""demand_kg"": 85.0,
+  ""price_inr_per_kg"": 70.64,
+  ""cost_inr"": 6000.0
+}"
+S09302,"{
+  ""demand_kg"": 63.7,
+  ""price_inr_per_kg"": 49.18,
+  ""cost_inr"": 31.34
+}"
+S09317,"{
+  ""demand_kg"": 58.2,
+  ""price_inr_per_kg"": 417.72,
+  ""cost_inr"": 24315.64
+}"
+S09339,"{
+  ""demand_kg"": 10.3,
+  ""price_inr_per_kg"": 236.56,
+  ""cost_inr"": 245.07
+}"
+S09356,"{
+  ""demand_kg"": 290,
+  ""price_inr_per_kg"": 195.22,
+  ""cost_inr"": 56814.18
+}"
+S09360,"{
+  ""demand_kg"": 58.2,
+  ""price_inr_per_kg"": 54.79,
+  ""cost_inr"": 62.17
+}"
+S09366,"{
+  ""demand_kg"": 152.0,
+  ""price_inr_per_kg"": 184.42,
+  ""cost_inr"": 282.04
+}"
+S09373,"{
+  ""demand_kg"": 10.08,
+  ""price_inr_per_kg"": 148.07,
+  ""cost_inr"": 149.37
+}"
+S09379,"{
+  ""demand_kg"": 111.5,
+  ""price_inr_per_kg"": 106.08,
+  ""cost_inr"": 118.04
+}"
+S09386,"{
+  ""demand_kg"": 1237.5,
+  ""price_inr_per_kg"": 61.47,
+  ""cost_inr"": 7605.0
+}"
+S09387,"{
+  ""demand_kg"": 1048.0,
+  ""price_inr_per_kg"": 57.0,
+  ""cost_inr"": 59632.0
+}"
+S09388,"{
+  ""demand_kg"": 10.752,
+  ""price_inr_per_kg"": 182.66,
+  ""cost_inr"": 1964.17
+}"
+S09389,"{
+  ""demand_kg"": 100.8,
+  ""price_inr_per_kg"": 54.52,
+  ""cost_inr"": 549.24
+}"
+S09396,"{
+  ""demand_kg"": 10.18,
+  ""price_inr_per_kg"": 151.71,
+  ""cost_inr"": 154.03
+}"
+S09405,"{
+  ""demand_kg"": 6.8,
+  ""price_inr_per_kg"": 42.85,
+  ""cost_inr"": 290.6
+}"
+S09415,"{
+  ""demand_kg"": 13.009,
+  ""price_inr_per_kg"": 48.00,
+  ""cost_inr"": 62.41
+}"
+S09418,"{
+  ""demand_kg"": 57.5,
+  ""price_inr_per_kg"": 38.35,
+  ""cost_inr"": 220.77
+}"
+S09434,"{
+  ""demand_kg"": 10.77,
+  ""price_inr_per_kg"": 197.4,
+  ""cost_inr"": 2125.07
+}"
+S09441,"{
+  ""demand_kg"": 256.0,
+  ""price_inr_per_kg"": 146.42,
+  ""cost_inr"": 37494.72
+}"
+S09449,"{
+  ""demand_kg"": 7.38,
+  ""price_inr_per_kg"": 37.42,
+  ""cost_inr"": 276.36
+}"
+S09466,"{
+  ""demand_kg"": 26.8,
+  ""price_inr_per_kg"": 169.23,
+  ""cost_inr"": 4533.06
+}"
+S09469,"{
+  ""demand_kg"": 10.351,
+  ""price_inr_per_kg"": 385.69,
+  ""cost_inr"": 4000.00
+}"
+S09474,"{
+  ""demand_kg"": 11.1,
+  ""price_inr_per_kg"": 33.55,
+  ""cost_inr"": 37.27
+}"
+S09483,"{
+  ""demand_kg"": 1237.5,
+  ""price_inr_per_kg"": 70.66,
+  ""cost_inr"": 86844.0
+}"
+S09500,"{
+  ""demand_kg"": 515,
+  ""price_inr_per_kg"": 380.17,
+  ""cost_inr"": 195829.5
+}"
+S09514,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 77.79,
+  ""cost_inr"": 77.79
+}"
+S09567,"{
+  ""demand_kg"": 54.0,
+  ""price_inr_per_kg"": 39.64,
+  ""cost_inr"": 21.36
+}"
+S09575,"{
+  ""demand_kg"": 1.277,
+  ""price_inr_per_kg"": 107.25,
+  ""cost_inr"": 136.87
+}"
+S09596,"{
+  ""demand_kg"": 162.0,
+  ""price_inr_per_kg"": 180.68,
+  ""cost_inr"": 29292.0
+}"
+S09629,"{
+  ""demand_kg"": 1600.0,
+  ""price_inr_per_kg"": 232.49,
+  ""cost_inr"": 372.0
+}"
+S09643,"{
+  ""demand_kg"": 220.0,
+  ""price_inr_per_kg"": 67.29,
+  ""cost_inr"": 147.98
+}"
+S09654,"{
+  ""demand_kg"": 15.12,
+  ""price_inr_per_kg"": 43.03,
+  ""cost_inr"": 65.09
+}"
+S09657,"{
+  ""demand_kg"": 41.16,
+  ""price_inr_per_kg"": 49.24,
+  ""cost_inr"": 2027.56
+}"
+S09662,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 73.67,
+  ""cost_inr"": 73.67
+}"
+S09695,"{
+  ""demand_kg"": 17.485,
+  ""price_inr_per_kg"": 44.78,
+  ""cost_inr"": 78.00
+}"
+S09705,"{
+  ""demand_kg"": 5.7,
+  ""price_inr_per_kg"": 35.6,
+  ""cost_inr"": 39.01
+}"
+S09738,"{
+  ""demand_kg"": 297.0,
+  ""price_inr_per_kg"": 157.54,
+  ""cost_inr"": 46836.3
+}"
+S09739,"{
+  ""demand_kg"": 243.6,
+  ""price_inr_per_kg"": 97.43,
+  ""cost_inr"": 237.48
+}"
+S09740,"{
+  ""demand_kg"": 28.0,
+  ""price_inr_per_kg"": 51.48,
+  ""cost_inr"": 14.61
+}"
+S09745,"{
+  ""demand_kg"": 1.709,
+  ""price_inr_per_kg"": 154.26,
+  ""cost_inr"": 263.37
+}"
+S09768,"{
+  ""demand_kg"": 22.4,
+  ""price_inr_per_kg"": 52.01,
+  ""cost_inr"": 116.42
+}"
+S09773,"{
+  ""demand_kg"": 385.0,
+  ""price_inr_per_kg"": 63.17,
+  ""cost_inr"": 24213.0
+}"
+S09786,"{
+  ""demand_kg"": 20.0,
+  ""price_inr_per_kg"": 52.01,
+  ""cost_inr"": 104.02
+}"
+S09812,"{
+  ""demand_kg"": 59.26,
+  ""price_inr_per_kg"": 52.3,
+  ""cost_inr"": 30.99
+}"
+S09832,"{
+  ""demand_kg"": 187.5,
+  ""price_inr_per_kg"": 238.0,
+  ""cost_inr"": 238.0
+}"
+S09844,"{
+  ""demand_kg"": 744.0,
+  ""price_inr_per_kg"": 66.4,
+  ""cost_inr"": 49392.0
+}"
+S09845,"{
+  ""demand_kg"": 825.75,
+  ""price_inr_per_kg"": 134.85,
+  ""cost_inr"": 111345.64
+}"
+S09849,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 243.74,
+  ""cost_inr"": 243.74
+}"
+S09856,"{
+  ""demand_kg"": 10.2,
+  ""price_inr_per_kg"": 142.09,
+  ""cost_inr"": 143.74
+}"
+S09859,"{
+  ""demand_kg"": 336.0,
+  ""price_inr_per_kg"": 53.98,
+  ""cost_inr"": 18144.0
+}"
+S09863,"{
+  ""demand_kg"": 515,
+  ""price_inr_per_kg"": 380.45,
+  ""cost_inr"": 195780.0
+}"
+S09865,"{
+  ""demand_kg"": 102.0,
+  ""price_inr_per_kg"": 35.82,
+  ""cost_inr"": 3635.44
+}"
+S09888,"{
+  ""demand_kg"": 18.44,
+  ""price_inr_per_kg"": 49.37,
+  ""cost_inr"": 91.16
+}"
+S09889,"{
+  ""demand_kg"": 12.3,
+  ""price_inr_per_kg"": 151.52,
+  ""cost_inr"": 1858.08
+}"
+S09897,"{
+  ""demand_kg"": 13.238,
+  ""price_inr_per_kg"": 57.14,
+  ""cost_inr"": 76.37
+}"
+S09921,"{
+  ""demand_kg"": 59.15,
+  ""price_inr_per_kg"": 52.14,
+  ""cost_inr"": 308.27
+}"
+S09923,"{
+  ""demand_kg"": 171.8,
+  ""price_inr_per_kg"": 140.65,
+  ""cost_inr"": 24090.0
+}"
+S09945,"{
+  ""demand_kg"": 22.5,
+  ""price_inr_per_kg"": 51.32,
+  ""cost_inr"": 115.27
+}"
+S09970,"{
+  ""demand_kg"": 16.342,
+  ""price_inr_per_kg"": 51.07,
+  ""cost_inr"": 83.41
+}"
+S09975,"{
+  ""demand_kg"": 71.87,
+  ""price_inr_per_kg"": 47.44,
+  ""cost_inr"": 3407.56
+}"
+S10005,"{
+  ""demand_kg"": 10.04,
+  ""price_inr_per_kg"": 31.49,
+  ""cost_inr"": 31.49
+}"
+S10025,"{
+  ""demand_kg"": 1489.97,
+  ""price_inr_per_kg"": 293.96,
+  ""cost_inr"": 437.86
+}"
+S10032,"{
+  ""demand_kg"": 67.4,
+  ""price_inr_per_kg"": 437.2,
+  ""cost_inr"": 295.04
+}"
+S10064,"{
+  ""demand_kg"": 330.8,
+  ""price_inr_per_kg"": 361.69,
+  ""cost_inr"": 119620.44
+}"
+S10081,"{
+  ""demand_kg"": 20.138,
+  ""price_inr_per_kg"": 32.31,
+  ""cost_inr"": 651.00
+}"
+S10103,"{
+  ""demand_kg"": 11.555,
+  ""price_inr_per_kg"": 160.22,
+  ""cost_inr"": 18.50
+}"
+S10124,"{
+  ""demand_kg"": 54.0,
+  ""price_inr_per_kg"": 42.58,
+  ""cost_inr"": 229.28
+}"
+S10130,"{
+  ""demand_kg"": 1038.0,
+  ""price_inr_per_kg"": 146.93,
+  ""cost_inr"": 152538.0
+}"
+S10132,"{
+  ""demand_kg"": 137.5,
+  ""price_inr_per_kg"": 361.2,
+  ""cost_inr"": 496.38
+}"
+S10162,"{
+  ""demand_kg"": 320.4,
+  ""price_inr_per_kg"": 51.08,
+  ""cost_inr"": 16340.8
+}"
+S10179,"{
+  ""demand_kg"": 113.5,
+  ""price_inr_per_kg"": 36.59,
+  ""cost_inr"": 4158.04
+}"
+S10187,"{
+  ""demand_kg"": 435.0,
+  ""price_inr_per_kg"": 104.42,
+  ""cost_inr"": 45450.0
+}"
+S10188,"{
+  ""demand_kg"": 51.836,
+  ""price_inr_per_kg"": 66.63,
+  ""cost_inr"": 34.56
+}"
+S10213,"{
+  ""demand_kg"": 20.17,
+  ""price_inr_per_kg"": 241.70,
+  ""cost_inr"": 486.17
+}"
+S10238,"{
+  ""demand_kg"": 109.6,
+  ""price_inr_per_kg"": 159.27,
+  ""cost_inr"": 173.56
+}"
+S10255,"{
+  ""demand_kg"": 23.0,
+  ""price_inr_per_kg"": 37.36,
+  ""cost_inr"": 86.91
+}"
+S10261,"{
+  ""demand_kg"": 18.44,
+  ""price_inr_per_kg"": 42.56,
+  ""cost_inr"": 78.57
+}"
+S10310,"{
+  ""demand_kg"": 1.516,
+  ""price_inr_per_kg"": 123.73,
+  ""cost_inr"": 185.47
+}"
+S10314,"{
+  ""demand_kg"": 15.056,
+  ""price_inr_per_kg"": 40.67,
+  ""cost_inr"": 61.04
+}"
+S10343,"{
+  ""demand_kg"": 83.0,
+  ""price_inr_per_kg"": 132.85,
+  ""cost_inr"": 11035.0
+}"
+S10400,"{
+  ""demand_kg"": 43.16,
+  ""price_inr_per_kg"": 37.94,
+  ""cost_inr"": 164.36
+}"
+S10446,"{
+  ""demand_kg"": 143.59,
+  ""price_inr_per_kg"": 143.59,
+  ""cost_inr"": 205.17
+}"
+S10454,"{
+  ""demand_kg"": 3.75,
+  ""price_inr_per_kg"": 88.89,
+  ""cost_inr"": 333.06
+}"
+S10483,"{
+  ""demand_kg"": 20.86,
+  ""price_inr_per_kg"": 38.95,
+  ""cost_inr"": 814.24
+}"
+S10532,"{
+  ""demand_kg"": 77.15,
+  ""price_inr_per_kg"": 34.41,
+  ""cost_inr"": 265.97
+}"
+S10536,"{
+  ""demand_kg"": 43.8,
+  ""price_inr_per_kg"": 39.26,
+  ""cost_inr"": 171.68
+}"
+S10537,"{
+  ""demand_kg"": 2000,
+  ""price_inr_per_kg"": 75.06,
+  ""cost_inr"": 150120.0
+}"
+S10547,"{
+  ""demand_kg"": 582.0,
+  ""price_inr_per_kg"": 430.28,
+  ""cost_inr"": 250.37
+}"
+S10557,"{
+  ""demand_kg"": 243.0,
+  ""price_inr_per_kg"": 102.8,
+  ""cost_inr"": 25000.0
+}"
+S10560,"{
+  ""demand_kg"": 15.2,
+  ""price_inr_per_kg"": 52.35,
+  ""cost_inr"": 79.56
+}"
+S10568,"{
+  ""demand_kg"": 608.8,
+  ""price_inr_per_kg"": 49.88,
+  ""cost_inr"": 30300.64
+}"
+S10583,"{
+  ""demand_kg"": 20.98,
+  ""price_inr_per_kg"": 49.99,
+  ""cost_inr"": 104.98
+}"
+S10599,"{
+  ""demand_kg"": 10.2,
+  ""price_inr_per_kg"": 38.2,
+  ""cost_inr"": 38.2
+}"
+S10625,"{
+  ""demand_kg"": 145.75,
+  ""price_inr_per_kg"": 236.10,
+  ""cost_inr"": 346.00
+}"
+S10637,"{
+  ""demand_kg"": 13.582,
+  ""price_inr_per_kg"": 65.08,
+  ""cost_inr"": 88.34
+}"
+S10649,"{
+  ""demand_kg"": 100.67,
+  ""price_inr_per_kg"": 242.67,
+  ""cost_inr"": 242.67
+}"
+S10655,"{
+  ""demand_kg"": 20.26,
+  ""price_inr_per_kg"": 37.52,
+  ""cost_inr"": 761.44
+}"
+S10666,"{
+  ""demand_kg"": 10.4,
+  ""price_inr_per_kg"": 46.1,
+  ""cost_inr"": 47.28
+}"
+S10677,"{
+  ""demand_kg"": 190.0,
+  ""price_inr_per_kg"": 50.14,
+  ""cost_inr"": 9527.6
+}"
+S10679,"{
+  ""demand_kg"": 17.291,
+  ""price_inr_per_kg"": 46.65,
+  ""cost_inr"": 80.77
+}"
+S10698,"{
+  ""demand_kg"": 32.5,
+  ""price_inr_per_kg"": 44.72,
+  ""cost_inr"": 145.47
+}"
+S10714,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 48.82,
+  ""cost_inr"": 48.82
+}"
+S10726,"{
+  ""demand_kg"": 23.286,
+  ""price_inr_per_kg"": 47.66,
+  ""cost_inr"": 113.00
+}"
+S10728,"{
+  ""demand_kg"": 41.39,
+  ""price_inr_per_kg"": 41.14,
+  ""cost_inr"": 41.39
+}"
+S10744,"{
+  ""demand_kg"": 78.3,
+  ""price_inr_per_kg"": 49.95,
+  ""cost_inr"": 39.14
+}"
+S10752,"{
+  ""demand_kg"": 23.5,
+  ""price_inr_per_kg"": 45.13,
+  ""cost_inr"": 105.97
+}"
+S10757,"{
+  ""demand_kg"": 72.6,
+  ""price_inr_per_kg"": 34.62,
+  ""cost_inr"": 251.13
+}"
+S10759,"{
+  ""demand_kg"": 260.0,
+  ""price_inr_per_kg"": 363.58,
+  ""cost_inr"": 94740.0
+}"
+S10766,"{
+  ""demand_kg"": 275.0,
+  ""price_inr_per_kg"": 62.91,
+  ""cost_inr"": 17295.0
+}"
+S10773,"{
+  ""demand_kg"": 29.09,
+  ""price_inr_per_kg"": 69.2,
+  ""cost_inr"": 20.12
+}"
+S10808,"{
+  ""demand_kg"": 47.8,
+  ""price_inr_per_kg"": 171.87,
+  ""cost_inr"": 8165.44
+}"
+S10815,"{
+  ""demand_kg"": 6.8,
+  ""price_inr_per_kg"": 44.82,
+  ""cost_inr"": 304.54
+}"
+S10836,"{
+  ""demand_kg"": 76.0,
+  ""price_inr_per_kg"": 406.0,
+  ""cost_inr"": 30896.0
+}"
+S10839,"{
+  ""demand_kg"": 77.25,
+  ""price_inr_per_kg"": 45.36,
+  ""cost_inr"": 350.41
+}"
+S10848,"{
+  ""demand_kg"": 21.12,
+  ""price_inr_per_kg"": 64.61,
+  ""cost_inr"": 137.66
+}"
+S10857,"{
+  ""demand_kg"": 119.7,
+  ""price_inr_per_kg"": 420.56,
+  ""cost_inr"": 503.37
+}"
+S10859,"{
+  ""demand_kg"": 1144.5,
+  ""price_inr_per_kg"": 416.53,
+  ""cost_inr"": 477.16
+}"
+S10865,"{
+  ""demand_kg"": 10.35,
+  ""price_inr_per_kg"": 43.02,
+  ""cost_inr"": 443.77
+}"
+S10872,"{
+  ""demand_kg"": 76.696,
+  ""price_inr_per_kg"": 268.09,
+  ""cost_inr"": 20558.754
+}"
+S10877,"{
+  ""demand_kg"": 14.092,
+  ""price_inr_per_kg"": 35.80,
+  ""cost_inr"": 35.80
+}"
+S10898,"{
+  ""demand_kg"": 16.795,
+  ""price_inr_per_kg"": 64.04,
+  ""cost_inr"": 107.57
+}"
+S10902,"{
+  ""demand_kg"": 155.8,
+  ""price_inr_per_kg"": 149.79,
+  ""cost_inr"": 233.47
+}"
+S10911,"{
+  ""demand_kg"": 22.88,
+  ""price_inr_per_kg"": 67.46,
+  ""cost_inr"": 152.37
+}"
+S10916,"{
+  ""demand_kg"": 15.613,
+  ""price_inr_per_kg"": 50.19,
+  ""cost_inr"": 48.11
+}"
+S10928,"{
+  ""demand_kg"": 48.75,
+  ""price_inr_per_kg"": 377.75,
+  ""cost_inr"": 18393.19
+}"
+S10951,"{
+  ""demand_kg"": 25.4,
+  ""price_inr_per_kg"": 35.86,
+  ""cost_inr"": 91.07
+}"
+S10969,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 226.83,
+  ""cost_inr"": 22683.0
+}"
+S10975,"{
+  ""demand_kg"": 73.8,
+  ""price_inr_per_kg"": 389.87,
+  ""cost_inr"": 28776.64
+}"
+S10982,"{
+  ""demand_kg"": 83.84,
+  ""price_inr_per_kg"": 72.8,
+  ""cost_inr"": 60.05
+}"
+S10984,"{
+  ""demand_kg"": 21.715,
+  ""price_inr_per_kg"": 40.07,
+  ""cost_inr"": 86.99
+}"
+S10988,"{
+  ""demand_kg"": 74.23,
+  ""price_inr_per_kg"": 46.66,
+  ""cost_inr"": 347.17
+}"
+S11000,"{
+  ""demand_kg"": 76.2,
+  ""price_inr_per_kg"": 89.31,
+  ""cost_inr"": 69.11
+}"
+S11018,"{
+  ""demand_kg"": 480,
+  ""price_inr_per_kg"": 411.61,
+  ""cost_inr"": 198240.0
+}"
+S11033,"{
+  ""demand_kg"": 33.02,
+  ""price_inr_per_kg"": 169.88,
+  ""cost_inr"": 56.11
+}"
+S11037,"{
+  ""demand_kg"": 10.2,
+  ""price_inr_per_kg"": 168.24,
+  ""cost_inr"": 171.75
+}"
+S11038,"{
+  ""demand_kg"": 832.0,
+  ""price_inr_per_kg"": 94.65,
+  ""cost_inr"": 78823.2
+}"
+S11075,"{
+  ""demand_kg"": 10.78,
+  ""price_inr_per_kg"": 151.7,
+  ""cost_inr"": 1615.67
+}"
+S11076,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 234.93,
+  ""cost_inr"": 234.93
+}"
+S11081,"{
+  ""demand_kg"": 134.0,
+  ""price_inr_per_kg"": 67.33,
+  ""cost_inr"": 88.27
+}"
+S11083,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 108.72,
+  ""cost_inr"": 108.72
+}"
+S11084,"{
+  ""demand_kg"": 17.064,
+  ""price_inr_per_kg"": 37.16,
+  ""cost_inr"": 63.39
+}"
+S11105,"{
+  ""demand_kg"": 540.0,
+  ""price_inr_per_kg"": 97.17,
+  ""cost_inr"": 52536.0
+}"
+S11116,"{
+  ""demand_kg"": 288.0,
+  ""price_inr_per_kg"": 176.68,
+  ""cost_inr"": 50823.392
+}"
+S11130,"{
+  ""demand_kg"": 520.0,
+  ""price_inr_per_kg"": 101.44,
+  ""cost_inr"": 52857.6
+}"
+S11147,"{
+  ""demand_kg"": 86.4,
+  ""price_inr_per_kg"": 164.39,
+  ""cost_inr"": 142.09
+}"
+S11150,"{
+  ""demand_kg"": 107.4,
+  ""price_inr_per_kg"": 147.03,
+  ""cost_inr"": 157.72
+}"
+S11171,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 52.9,
+  ""cost_inr"": 52.9
+}"
+S11218,"{
+  ""demand_kg"": 16.122,
+  ""price_inr_per_kg"": 40.23,
+  ""cost_inr"": 64.99
+}"
+S11236,"{
+  ""demand_kg"": 19.0,
+  ""price_inr_per_kg"": 265.1,
+  ""cost_inr"": 507.59
+}"
+S11251,"{
+  ""demand_kg"": 10.69,
+  ""price_inr_per_kg"": 159.49,
+  ""cost_inr"": 168.99
+}"
+S11255,"{
+  ""demand_kg"": 2250.0,
+  ""price_inr_per_kg"": 46.78,
+  ""cost_inr"": 105450.0
+}"
+S11265,"{
+  ""demand_kg"": 1250.0,
+  ""price_inr_per_kg"": 153.05,
+  ""cost_inr"": 191287.5
+}"
+S11275,"{
+  ""demand_kg"": 297.45,
+  ""price_inr_per_kg"": 152.63,
+  ""cost_inr"": 45420.07
+}"
+S11276,"{
+  ""demand_kg"": 1.635,
+  ""price_inr_per_kg"": 86.32,
+  ""cost_inr"": 141.14
+}"
+S11280,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 58.29,
+  ""cost_inr"": 58.29
+}"
+S11287,"{
+  ""demand_kg"": 152.5,
+  ""price_inr_per_kg"": 369.35,
+  ""cost_inr"": 56420.75
+}"
+S11305,"{
+  ""demand_kg"": 10.24,
+  ""price_inr_per_kg"": 35.63,
+  ""cost_inr"": 364.07
+}"
+S11311,"{
+  ""demand_kg"": 10.08,
+  ""price_inr_per_kg"": 70.45,
+  ""cost_inr"": 704.5
+}"
+S11324,"{
+  ""demand_kg"": 1280.0,
+  ""price_inr_per_kg"": 66.51,
+  ""cost_inr"": 85296.0
+}"
+S11331,"{
+  ""demand_kg"": 17.2,
+  ""price_inr_per_kg"": 168.5,
+  ""cost_inr"": 28.91
+}"
+S11340,"{
+  ""demand_kg"": 242.0,
+  ""price_inr_per_kg"": 117.7,
+  ""cost_inr"": 28524.4
+}"
+S11391,"{
+  ""demand_kg"": 11.15,
+  ""price_inr_per_kg"": 41.84,
+  ""cost_inr"": 46.73
+}"
+S11396,"{
+  ""demand_kg"": 25.35,
+  ""price_inr_per_kg"": 170.48,
+  ""cost_inr"": 4321.04
+}"
+S11422,"{
+  ""demand_kg"": 84.11,
+  ""price_inr_per_kg"": 89.37,
+  ""cost_inr"": 75.23
+}"
+S11456,"{
+  ""demand_kg"": 556.5,
+  ""price_inr_per_kg"": 379.44,
+  ""cost_inr"": 211.76
+}"
+S11484,"{
+  ""demand_kg"": 10.62,
+  ""price_inr_per_kg"": 193.64,
+  ""cost_inr"": 2058.87
+}"
+S11493,"{
+  ""demand_kg"": 134.26,
+  ""price_inr_per_kg"": 49.45,
+  ""cost_inr"": 66.41
+}"
+S11516,"{
+  ""demand_kg"": 11.4,
+  ""price_inr_per_kg"": 397.44,
+  ""cost_inr"": 4538.64
+}"
+S11529,"{
+  ""demand_kg"": 118.71,
+  ""price_inr_per_kg"": 72.94,
+  ""cost_inr"": 8670.07
+}"
+S11557,"{
+  ""demand_kg"": 7.5,
+  ""price_inr_per_kg"": 34.39,
+  ""cost_inr"": 25.77
+}"
+S11561,"{
+  ""demand_kg"": 23.125,
+  ""price_inr_per_kg"": 48.16,
+  ""cost_inr"": 111.4125
+}"
+S11576,"{
+  ""demand_kg"": 9.32,
+  ""price_inr_per_kg"": 135.27,
+  ""cost_inr"": 1262.47
+}"
+S11581,"{
+  ""demand_kg"": 19.615,
+  ""price_inr_per_kg"": 50.22,
+  ""cost_inr"": 98.54
+}"
+S11588,"{
+  ""demand_kg"": 20.82,
+  ""price_inr_per_kg"": 69.72,
+  ""cost_inr"": 1431.07
+}"
+S11600,"{
+  ""demand_kg"": 3.42,
+  ""price_inr_per_kg"": 44.88,
+  ""cost_inr"": 153.96
+}"
+S11634,"{
+  ""demand_kg"": 290.0,
+  ""price_inr_per_kg"": 233.07,
+  ""cost_inr"": 67590.3
+}"
+S11720,"{
+  ""demand_kg"": 127.5,
+  ""price_inr_per_kg"": 279.09,
+  ""cost_inr"": 355.57
+}"
+S11738,"{
+  ""demand_kg"": 4.736,
+  ""price_inr_per_kg"": 186.63,
+  ""cost_inr"": 894.99
+}"
+S11830,"{
+  ""demand_kg"": 1375,
+  ""price_inr_per_kg"": 1434.12,
+  ""cost_inr"": 509250.0
+}"
+S11873,"{
+  ""demand_kg"": 257.5,
+  ""price_inr_per_kg"": 395.76,
+  ""cost_inr"": 102037.5
+}"
+S11875,"{
+  ""demand_kg"": 15.142,
+  ""price_inr_per_kg"": 59.03,
+  ""cost_inr"": 91.35
+}"
+S11886,"{
+  ""demand_kg"": 3.59,
+  ""price_inr_per_kg"": 52.58,
+  ""cost_inr"": 188.47
+}"
+S11894,"{
+  ""demand_kg"": 81.6,
+  ""price_inr_per_kg"": 93.23,
+  ""cost_inr"": 76.09
+}"
+S11929,"{
+  ""demand_kg"": 37.07,
+  ""price_inr_per_kg"": 153.40,
+  ""cost_inr"": 57.07
+}"
+S11951,"{
+  ""demand_kg"": 398.0,
+  ""price_inr_per_kg"": 148.09,
+  ""cost_inr"": 58922.22
+}"
+S11961,"{
+  ""demand_kg"": 15.52,
+  ""price_inr_per_kg"": 46.05,
+  ""cost_inr"": 71.44
+}"
+S12012,"{
+  ""demand_kg"": 18.37,
+  ""price_inr_per_kg"": 46.03,
+  ""cost_inr"": 84.51
+}"
+S12033,"{
+  ""demand_kg"": 1980.0,
+  ""price_inr_per_kg"": 68.44,
+  ""cost_inr"": 135120.0
+}"
+S12044,"{
+  ""demand_kg"": 13.37,
+  ""price_inr_per_kg"": 50.4,
+  ""cost_inr"": 66.84
+}"
+S12058,"{
+  ""demand_kg"": 107.2,
+  ""price_inr_per_kg"": 162.18,
+  ""cost_inr"": 173.02
+}"
+S12070,"{
+  ""demand_kg"": 336.0,
+  ""price_inr_per_kg"": 52.43,
+  ""cost_inr"": 17659.2
+}"
+S12072,"{
+  ""demand_kg"": 261.99,
+  ""price_inr_per_kg"": 63.93,
+  ""cost_inr"": 16789.07
+}"
+S12084,"{
+  ""demand_kg"": 6.66,
+  ""price_inr_per_kg"": 47.16,
+  ""cost_inr"": 314.16
+}"
+S12093,"{
+  ""demand_kg"": 41.78,
+  ""price_inr_per_kg"": 50.29,
+  ""cost_inr"": 209.43
+}"
+S12154,"{
+  ""demand_kg"": 6.84,
+  ""price_inr_per_kg"": 38.46,
+  ""cost_inr"": 26.31
+}"
+S12179,"{
+  ""demand_kg"": 10.0,
+  ""price_inr_per_kg"": 161.39,
+  ""cost_inr"": 161.39
+}"
+S12203,"{
+  ""demand_kg"": 7.54,
+  ""price_inr_per_kg"": 417.47,
+  ""cost_inr"": 3154.33
+}"
+S12232,"{
+  ""demand_kg"": 24.6,
+  ""price_inr_per_kg"": 49.61,
+  ""cost_inr"": 122.11
+}"
+S12271,"{
+  ""demand_kg"": 1.265,
+  ""price_inr_per_kg"": 88.72,
+  ""cost_inr"": 112.27
+}"
+S12287,"{
+  ""demand_kg"": 2800.0,
+  ""price_inr_per_kg"": 66.42,
+  ""cost_inr"": 185328.0
+}"
+S12300,"{
+  ""demand_kg"": 140.0,
+  ""price_inr_per_kg"": 1400.0,
+  ""cost_inr"": 52000.0
+}"
+S12315,"{
+  ""demand_kg"": 138.0,
+  ""price_inr_per_kg"": 184.08,
+  ""cost_inr"": 255.92
+}"
+S12338,"{
+  ""demand_kg"": 732.5,
+  ""price_inr_per_kg"": 256.81,
+  ""cost_inr"": 187845.5
+}"
+S12430,"{
+  ""demand_kg"": 121.25,
+  ""price_inr_per_kg"": 117.98,
+  ""cost_inr"": 143.23
+}"
+S12442,"{
+  ""demand_kg"": 67.5,
+  ""price_inr_per_kg"": 39.14,
+  ""cost_inr"": 26.38
+}"
+S12458,"{
+  ""demand_kg"": 70.0,
+  ""price_inr_per_kg"": 83.3,
+  ""cost_inr"": 58.29
+}"
+S12464,"{
+  ""demand_kg"": 1425.0,
+  ""price_inr_per_kg"": 373.52,
+  ""cost_inr"": 533325.0
+}"
+S12468,"{
+  ""demand_kg"": 74.0,
+  ""price_inr_per_kg"": 98.48,
+  ""cost_inr"": 72.77
+}"
+S12475,"{
+  ""demand_kg"": 93.8,
+  ""price_inr_per_kg"": 99.8,
+  ""cost_inr"": 93.54
+}"
+S12488,"{
+  ""demand_kg"": 410.25,
+  ""price_inr_per_kg"": 182.71,
+  ""cost_inr"": 749.27
+}"
+S12511,"{
+  ""demand_kg"": 96.24,
+  ""price_inr_per_kg"": 101.62,
+  ""cost_inr"": 97.88
+}"
+S12531,"{
+  ""demand_kg"": 100.0,
+  ""price_inr_per_kg"": 74.55,
+  ""cost_inr"": 74.55
+}"
+S12561,"{
+  ""demand_kg"": 10.08,
+  ""price_inr_per_kg"": 46.18,
+  ""cost_inr"": 46.18
+}"
+S12582,"{
+  ""demand_kg"": 76.2,
+  ""price_inr_per_kg"": 160.44,
+  ""cost_inr"": 12232.04
+}"
+S12586,"{
+  ""demand_kg"": 20.38,
+  ""price_inr_per_kg"": 44.39,
+  ""cost_inr"": 89.43
+}"
+S12592,"{
+  ""demand_kg"": 12.422,
+  ""price_inr_per_kg"": 43.72,
+  ""cost_inr"": 54.34
+}"
+S12618,"{
+  ""demand_kg"": 1140.0,
+  ""price_inr_per_kg"": 98.41,
+  ""cost_inr"": 112356.0
+}"
+S12636,"{
+  ""demand_kg"": 100.2,
+  ""price_inr_per_kg"": 106.52,
+  ""cost_inr"": 106.81
+}"
+S12649,"{
+  ""demand_kg"": 43.8,
+  ""price_inr_per_kg"": 38.78,
+  ""cost_inr"": 169.16
+}"
+S12650,"{
+  ""demand_kg"": 678.0,
+  ""price_inr_per_kg"": 37.68,
+  ""cost_inr"": 25536.0
+}"
+S12667,"{
+  ""demand_kg"": 239.09,
+  ""price_inr_per_kg"": 239.09,
+  ""cost_inr"": 239.09
+}"
+S12717,"{
+  ""demand_kg"": 34.97,
+  ""price_inr_per_kg"": 33.97,
+  ""cost_inr"": 118.33
+}"
+S12724,"{
+  ""demand_kg"": 148.5,
+  ""price_inr_per_kg"": 79.49,
+  ""cost_inr"": 11807.54
+}"
+S12790,"{
+  ""demand_kg"": 76.75,
+  ""price_inr_per_kg"": 78.79,
+  ""cost_inr"": 6050.07
+}"
+S12839,"{
+  ""demand_kg"": 83.76,
+  ""price_inr_per_kg"": 83.76,
+  ""cost_inr"": 69.99
+}"
+S12846,"{
+  ""demand_kg"": 11.297,
+  ""price_inr_per_kg"": 33.44,
+  ""cost_inr"": 37.56
+}"
+S12865,"{
+  ""demand_kg"": 79.492,
+  ""price_inr_per_kg"": 66.26,
+  ""cost_inr"": 52.65
+}"
+S12875,"{
+  ""demand_kg"": 14.0,
+  ""price_inr_per_kg"": 35.73,
+  ""cost_inr"": 49.99
+}"
+S12882,"{
+  ""demand_kg"": 59.88,
+  ""price_inr_per_kg"": 53.61,
+  ""cost_inr"": 62.33
+}"
+S12883,"{
+  ""demand_kg"": 1071.0,
+  ""price_inr_per_kg"": 163.69,
+  ""cost_inr"": 173.54
+}"
+S12888,"{
+  ""demand_kg"": 50.76,
+  ""price_inr_per_kg"": 156.69,
+  ""cost_inr"": 79.51
+}"
+S12906,"{
+  ""demand_kg"": 380.9,
+  ""price_inr_per_kg"": 169.8,
+  ""cost_inr"": 64722.22
+}"
+S12920,"{
+  ""demand_kg"": 1432.56,
+  ""price_inr_per_kg"": 68.59,
+  ""cost_inr"": 98244.64
+}"
+S12956,"{
+  ""demand_kg"": 880.0,
+  ""price_inr_per_kg"": 286.1,
+  ""cost_inr"": 251.04
+}"
+S12957,"{
+  ""demand_kg"": 294.5,
+  ""price_inr_per_kg"": 391.03,
+  ""cost_inr"": 115220.35
+}"
+S12975,"{
+  ""demand_kg"": 1400.0,
+  ""price_inr_per_kg"": 401.83,
+  ""cost_inr"": 561.36
+}"
+S13005,"{
+  ""demand_kg"": 15.2,
+  ""price_inr_per_kg"": 33.97,
+  ""cost_inr"": 51.53
+}"
+S13008,"{
+  ""demand_kg"": 103.0,
+  ""price_inr_per_kg"": 71.58,
+  ""cost_inr"": 7334.0
+}"
+S13009,"{
+  ""demand_kg"": 92.88,
+  ""price_inr_per_kg"": 305.61,
+  ""cost_inr"": 28410.04
+}"
+S13013,"{
+  ""demand_kg"": 475.5,
+  ""price_inr_per_kg"": 398.83,
+  ""cost_inr"": 189947.55
+}"
+S13017,"{
+  ""demand_kg"": 12.5,
+  ""price_inr_per_kg"": 110.24,
+  ""cost_inr"": 138.54
+}"
+S13023,"{
+  ""demand_kg"": 14.694,
+  ""price_inr_per_kg"": 34.56,
+  ""cost_inr"": 49.73
+}"
+S13055,"{
+  ""demand_kg"": 334.5,
+  ""price_inr_per_kg"": 69.19,
+  ""cost_inr"": 23148.69
+}"
+S13064,"{
+  ""demand_kg"": 2.083,
+  ""price_inr_per_kg"": 127.09,
+  ""cost_inr"": 262.63
+}"
+S13101,"{
+  ""demand_kg"": 475.5,
+  ""price_inr_per_kg"": 389.64,
+  ""cost_inr"": 186024.0
+}"
+S13109,"{
+  ""demand_kg"": 113.0,
+  ""price_inr_per_kg"": 34.24,
+  ""cost_inr"": 38.57
+}"
+S13128,"{
+  ""demand_kg"": 334.4,
+  ""price_inr_per_kg"": 374.84,
+  ""cost_inr"": 125423.6
+}"
+S13171,"{
+  ""demand_kg"": 224.0,
+  ""price_inr_per_kg"": 165.24,
+  ""cost_inr"": 37000.0
+}"
+S13177,"{
+  ""demand_kg"": 20.38,
+  ""price_inr_per_kg"": 38.14,
+  ""cost_inr"": 77.77
+}"

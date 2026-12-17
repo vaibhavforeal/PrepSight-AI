@@ -1,0 +1,13 @@
+group,field,versus,n,venues,wins,ties,losses,delta_pp,low_pp,high_pp
+all,demand_kg,Base,800,25,728,9,63,-2130.970368,-2799.840709,-1659.363088
+all,demand_kg,Historical,800,25,417,4,379,0.041038,-0.908907,1.005277
+all,price_inr_per_kg,Base,800,25,404,15,381,-23.184771,-58.623806,-1.807647
+all,price_inr_per_kg,Historical,800,25,396,14,390,-0.121186,-0.399166,0.132447
+all,cost_inr,Base,800,25,758,0,42,-1664.250621,-2171.451163,-1316.375742
+all,cost_inr,Historical,800,25,404,0,396,1.178722,-0.118896,2.538627
+scheduled,demand_kg,Base,62,22,60,0,2,-1443.241920,-2297.340103,-751.852467
+scheduled,demand_kg,Historical,62,22,37,0,25,0.458854,-2.670017,3.431495
+scheduled,price_inr_per_kg,Base,62,22,34,2,26,-0.401232,-0.962194,0.240503
+scheduled,price_inr_per_kg,Historical,62,22,35,1,26,-0.433533,-1.005840,0.223128
+scheduled,cost_inr,Base,62,22,58,0,4,-994.858124,-1977.488965,-402.368672
+scheduled,cost_inr,Historical,62,22,33,0,29,0.012052,-4.394995,3.624950

@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "start": "2023-01-01",
+  "end": "2025-12-31",
+  "holdout_start": "2025-07-01",
+  "unseen": ["R004","R009","R015","R018","R023"],
+  "ingredients": ["Rice","Wheat flour","Tomato","Onion","Potato","Chicken","Paneer","Cooking oil","Green chilli","Ginger"],
+  "inr_per_kg": [60,45,35,40,30,220,350,140,80,120],
+  "volatility": [0.035,0.04,0.21,0.16,0.09,0.06,0.035,0.06,0.18,0.14],
+  "annual_inflation": 0.055,
+  "weekend_lift": 0.24,
+  "booking_rate": 0.32,
+  "categories": {
+    "Vegetarian": {"count":6,"covers":[80,300],"ticket":190,"grams":[93,68,52,28,58,0,47,17,4,5],"diwali":0.48},
+    "Biryani": {"count":6,"covers":[100,500],"ticket":285,"grams":[142,9,31,65,8,145,8,22,5,7],"diwali":-0.19},
+    "South Indian": {"count":7,"covers":[150,600],"ticket":125,"grams":[125,12,41,39,52,24,7,14,4,4],"diwali":0.26},
+    "Multi-cuisine": {"count":6,"covers":[80,400],"ticket":340,"grams":[76,51,47,43,34,94,31,20,4,6],"diwali":0.14}
+  },
+  "diwali_dates":["2023-11-12","2024-10-31","2025-10-20"],
+  "annual_events":{"promotion":12,"closure":3,"bulk_order":9,"shortage":6,"cricket":8,"city_fair":4}
+}

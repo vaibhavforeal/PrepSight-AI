@@ -1,0 +1,213 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprig · Restaurant forecast</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182e28;background:#f6f7f2;font:14px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;--green:#076e51;--muted:#62736c;--line:#dfe5dd}
+main,nav{width:min(1280px,94%);margin:auto}header{background:#103e33;color:white}nav,.flex,.space,button,.chip,.seg,.legend{display:flex;align-items:center;gap:10px}nav,.space{justify-content:space-between}nav{height:65px}.brand{font-weight:650;letter-spacing:-1px;font-size:25px}.logo{width:33px;color:#caf488}.divide{border-left:1px solid #ffffff40;padding-left:20px;margin-left:10px;color:#d6e7de}.dot{display:inline-block;background:#bae580;width:7px;height:7px;border-radius:50%}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #d6ded6;border-radius:9px;padding:10px 14px;cursor:pointer}button{font-weight:600;justify-content:center;white-space:nowrap}button:hover,select:hover{background:#edf4ef}button:active{transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #95bfea}.icon{width:18px;height:18px;flex-shrink:0;vertical-align:middle}.ghost{background:transparent;border:0;padding:6px;color:var(--muted)}header .ghost{color:white}header .ghost:hover{background:#ffffff20}.primary{background:var(--green);color:white;border-color:transparent}.primary:hover{background:#07543f}h1,h2,p,h3{margin:0}h1{font-size:clamp(27px,3vw,36px);letter-spacing:-1.35px;line-height:1.2}h2{font-size:19px;letter-spacing:-.45px}p,small,.muted,.legend,label{color:var(--muted)}small,.legend{font-size:12px}.title{margin:30px 0 22px}.title p{margin-top:7px}.venue{position:relative}.venue select{padding-left:42px;min-width:246px;font-weight:600}.venue .icon{position:absolute;left:14px;top:12px;color:var(--green)}.cards,.grid{display:grid;gap:18px;margin-bottom:18px}.cards{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:minmax(0,2.2fr) minmax(314px,1fr)}article{background:white;border-radius:16px;border:1px solid var(--line);padding:22px;box-shadow:0 2px 3px #173d2804;min-width:0}.card{position:relative;padding:18px 21px}.card .flex{color:#4c6058;font-weight:500}.badge{display:grid;place-items:center;width:32px;height:32px;background:#e6f4eb;color:#077e59;border-radius:10px;flex-shrink:0}.gold{color:#ad6813;background:#fff2d9}.blue{color:#4461a9;background:#eaf0ff}.val{font-size:30px;font-weight:650;letter-spacing:-1px;margin:7px 0 3px}.val span{font-size:17px;font-weight:500;letter-spacing:0}.spark{position:absolute;right:18px;width:28%;top:53px}.change{color:#087555;font-weight:600}.seg{border-radius:10px;background:#f1f3ef;padding:4px;gap:2px}.seg button{border:0;padding:6px 13px;background:transparent;font-size:13px;color:#5a6c65}.seg .active{background:white;color:#125b46;box-shadow:0 1px 4px #142d2021}.legend{gap:17px;flex-wrap:wrap;margin:17px 0 9px}.legend span{display:inline-flex;align-items:center;gap:6px}.key{width:19px;border-top:3px solid var(--green)}.base{border-top:2px dashed #89958e}.orange{background:#dc742e}.plot{height:255px;position:relative}.plot svg{width:100%;height:100%;overflow:visible;touch-action:pan-y}.tip{position:absolute;pointer-events:none;background:#123e34;color:white;padding:10px 13px;box-shadow:0 3px 10px #0002;border-radius:9px;font-size:12px;line-height:1.65;z-index:1}.tip b{color:#d2efac}.filters{padding-top:14px;border-top:1px solid #edf0eb}.filters select{padding:6px 8px;font-size:13px}.chip{font-size:12px;font-weight:600;color:#50665b;background:#f1f5ed;border-radius:20px;padding:4px 10px;gap:5px}.events{display:flex;flex-direction:column}.events .primary{padding:8px 11px;font-size:13px;gap:5px}.event{padding:15px 0;border-bottom:1px solid #edf0eb;gap:8px}.event .badge{width:39px;height:39px}.event button{padding:5px}.event strong{font-weight:600}.event .flex{gap:4px}#list{overflow:auto;max-height:275px;margin:10px 0}.events footer{margin-top:auto;padding-top:10px}.events footer button{font-size:13px;color:var(--green)}.empty{padding:34px 8px;text-align:center;color:var(--muted)}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}td,th{padding:12px;border-bottom:1px solid #edf0eb}th{font-weight:500;font-size:13px;background:#f6f8f4;color:#52685e}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:600}.scroll{overflow:auto;margin-top:18px}.bar{height:6px;border-radius:6px;background:#e8efe9;width:80px;display:inline-block;margin-left:14px;vertical-align:middle}.bar i{display:block;height:100%;border-radius:6px;background:#389574}main>footer{padding:17px 0 32px;color:var(--muted);font-size:13px}dialog{border:1px solid var(--line);border-radius:18px;width:min(440px,94%);color:inherit;padding:24px;box-shadow:0 16px 60px #0002}dialog::backdrop{background:#0e291f68}label{display:grid;gap:6px;font-weight:500;margin:16px 0}label>*{width:100%;color:#182e28}dialog p{margin:14px 0}dialog .primary{width:100%}.error{color:#ab4210}#range{padding:7px 10px;font-size:13px}.nowrap{white-space:nowrap}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.spark{display:none}.title{align-items:start;flex-direction:column}.card{padding:15px}.val{font-size:25px}.cards,.grid{gap:10px}.divide{display:none}}
+@media(max-width:650px){main,nav{width:94%}.cards{grid-template-columns:1fr 1fr}.card:last-child{grid-column:1/-1}.card:last-child .spark{display:block;top:35px}.card .badge,.status,.bar{display:none}.card{padding:12px}.val{font-size:22px}.card .flex{font-size:13px}.title{margin:20px 0 14px}.tools{flex-wrap:wrap}.venue select{min-width:0;width:100%}.venue{flex:1;min-width:190px}.tools button{padding:10px}.tools button span{display:none}article{padding:15px}.filters,.chartHead,.tableHead{flex-wrap:wrap}.plot{height:225px}.legend{gap:10px}h2{font-size:17px}.seg button{padding:6px 9px}.title p{font-size:13px}}
+.rangebar{background:white;border:1px solid var(--line);border-radius:14px;padding:14px 19px;margin-bottom:18px;flex-wrap:wrap;gap:12px}
+.rangebar label{display:flex;align-items:center;margin:0;gap:9px}
+.rangebar input{padding:8px 10px;width:auto}
+.rangebar .flex{flex-wrap:wrap}
+#rangeNote{font-size:13px}
+#rangeError:empty{display:none}
+#rangeError{width:100%}
+#form label{min-width:0}
+#form input{padding:9px 5px}
+#list small{font-size:11px}
+@media(max-width:700px){.rangebar label{flex:1;display:grid;min-width:0}.rangebar input{width:100%;min-width:0;padding:8px 4px}.rangebar .flex{width:100%}.rangebar .primary{width:100%}.rangebar .seg{width:100%;justify-content:space-between}.rangebar .seg button{flex:auto}.rangebar{padding:12px}.filters small{max-width:100%}}
+</style>
+<header><nav><div class="flex"><div class="brand flex"><svg viewBox="0 0 36 36" class="logo" fill="currentColor"><path d="M17 32C4 31 2 22 2 14c11 0 16 6 15 18M19 24C17 10 23 5 34 4c0 13-6 18-15 20M14 15C7 13 6 7 7 2c8 2 10 7 7 13"/><circle cx="23" cy="29" r="4"/></svg>Sprig</div><span class="divide">Food intelligence</span></div><div class="flex"><span class="status"><i class="dot"></i> &nbsp; Synthetic data &nbsp; · &nbsp; Bengaluru</span><button class="ghost" onclick="info.showModal()" aria-label="Model details" data-icon="info">Model details</button></div></nav></header>
+<main><section class="space title"><div><h1>Ingredient forecast</h1><p>Explore how upcoming events change demand and ingredient costs.</p></div><div class="flex tools"><div class="venue" data-icon="shop"><select id="restaurant" aria-label="Restaurant"></select></div><button onclick="downloadCSV()" aria-label="Export forecast CSV" data-icon="download"><span>Export CSV</span></button></div></section>
+<form id="period" class="space rangebar"><div class="flex"><label>From<input type="date" id="from" required></label><label>To<input type="date" id="to" required></label><button class="primary">Apply dates</button></div>
+<div class="seg" id="quick"><button type="button" value="7">Next 7 days</button><button type="button" value="30">30 days</button><button type="button" value="90">90 days</button></div>
+<p id="rangeError" class="error" role="alert"></p><p id="rangeNote" aria-live="polite"></p></form>
+<section class="cards" id="cards" aria-live="polite"></section>
+<section class="grid"><article><div class="space chartHead"><h2>Forecast timeline</h2><div class="seg"><button id="demand" onclick="metric('kg')">Demand</button><button id="cost" onclick="metric('cost')">Cost</button></div></div>
+<div class="legend"><span><i class="key"></i>With events</span><span><i class="key base"></i>Baseline</span><span><i class="dot orange"></i>Event day</span></div>
+<div class="plot" id="plot"></div><div class="space filters"><select id="item" aria-label="Timeline ingredient"></select><small id="periodLabel"></small></div></article>
+<article class="events"><div class="space"><h2>Upcoming events</h2><button class="primary" onclick="edit()" data-icon="plus">Add event</button></div><div id="list"></div><footer class="space"><small id="note"></small><button class="ghost" id="clear"></button></footer></article></section>
+<article><div class="space tableHead"><div><h2>Ingredient breakdown</h2><p id="summary"></p></div><select id="day" aria-label="Breakdown date"></select></div><div class="scroll"><table><thead><tr><th>Ingredient</th><th>Demand (kg)</th><th>Change (kg)</th><th>Avg. ₹/kg</th><th>Forecast cost</th><th>Change (₹)</th></tr></thead><tbody id="tbody"></tbody></table></div></article>
+<footer>Synthetic history ends 31 Dec 2025 · Estimates beyond 30 days reuse the 30-day model. All costs include expected waste.</footer></main>
+<dialog id="editor"><form id="form"><div class="space"><h2 id="editTitle"></h2><button type="button" class="ghost" data-icon="x" aria-label="Close" onclick="editor.close()"></button></div><p id="forVenue"></p>
+<label>Event type<select id="kind"></select></label><div class="space"><label style="flex:1">Start<input id="start" type="date" required></label><label style="flex:1">End<input id="end" type="date" required></label></div><p id="hint"></p><p class="error" role="alert" id="error"></p><button class="primary">Save event</button></form></dialog>
+<dialog id="info"><div class="space"><h2>How forecasts work</h2><button class="ghost" data-icon="x" aria-label="Close" onclick="info.close()"></button></div>
+<p>This offline simulation uses the last 56 days of synthetic records through 31 Dec 2025. Each restaurant has an independent scenario. All added events are treated as known. Dates use the Bengaluru calendar. The baseline uses the same model without added events.</p>
+<p>Ridge models predict customer counts and market prices. Historical kg per customer, supplier terms and waste convert these to net ingredient demand and cost. Coverage is limited to the ten tracked ingredients.</p>
+<p>On the July–December 2025 synthetic test for 20 fitted venues, seven-day demand error was 12.84% and cost error was 14.27% (WAPE). These results do not validate the individual scenarios.</p>
+<p>Lead times are measured from 31 Dec 2025, independent of the viewing window. Weights between trained days are linearly interpolated. Beyond 30 days, the simulation keeps the 30-day weights and historical costs, adjusting for the actual weekday and selected events. It does not project inflation, growth or new supply shocks. Promotions beyond day 7, bulk orders after day 1 and public events beyond day 14 use the last supported effect. These extensions are unvalidated. Closures override demand. Festival prices can change up to three days beforehand.</p>
+<p>Events are hypothetical, including festival dates. New scenarios are stored locally when browser storage is available. The ingredient filter applies to the chart. Export includes all applicable ingredients for the selected period.</p></dialog>
+<script>
+const M=__MODEL__;
+const $=s=>document.getElementById(s), paths={
+shop:'M3 10v11h18V10M2 10l2-7h16l2 7Q20 15 17 10Q14 15 12 10Q9 15 7 10Q4 15 2 10M9 21v-6h6v6',
+download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',info:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 11v6m0-10v.5',
+plus:'M5 12h14M12 5v14',x:'M6 6l12 12M18 6 6 18',edit:'M4 16 17 3l4 4-13 13-5 1zM14 6l4 4',
+box:'M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7 5l9 5',rupee:'M5 5h14M5 10h14M7 5c11 0 11 10 0 10l7 7',
+trend:'M2 18l7-7 4 4 9-10M15 5h7v7',tag:'M3 3h9l10 10-9 9L3 12zM8 8h.5',ball:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M5 5q12 0 14 14M5 19Q6 6 19 5',
+star:'M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z',trash:'M3 6h18M6 6l1 15h10l1-15M9 6V3h6v3M10 10v7m4-7v7'};
+const icon=k=>'<svg class="icon" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>';
+document.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)));
+const types={promotion:['Promotion','tag','gold',7],bulk_order:['Bulk order','box','blue',1],cricket:['Cricket match','ball','',14],city_fair:['City fair','star','gold',14],closure:['Closure','shop','blue'],Diwali:['Diwali','star','gold'],Christmas:['Christmas','star',''],holiday:['National holiday','star','blue']};
+const opt=(v,t)=>'<option value="'+v+'">'+t+'</option>'; 
+// Store dates as calendar days since the last observation, including old January scenarios.
+const DAY=86400000,origin=Date.UTC(2025,11,31);
+const dateOf=d=>new Date(origin+d*DAY);
+const iso=d=>dateOf(d).toISOString().slice(0,10);
+const offset=value=>(Date.parse(value+'T00:00:00Z')-origin)/DAY;
+const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'});
+const shortFmt=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',day:'numeric',month:'short'});
+const format=d=>fmt.format(dateOf(d)),short=d=>shortFmt.format(dateOf(d));
+const span=(a,b)=>a===b?format(a):(iso(a).slice(0,4)===iso(b).slice(0,4)?short(a):format(a))+' – '+format(b);
+const tomorrow=Math.max(1,Math.floor((Date.now()+330*60000-origin)/DAY)+1);
+let first=tomorrow,last=first+29;
+const dateOK=d=>Number.isInteger(d)&&d>=1&&d<=offset('9999-12-31');
+for(const id of ['from','to','start','end']){
+ $(id).min=iso(1);$(id).max='9999-12-31'
+}
+function syncRange(){
+ $('from').value=iso(first);$('to').value=iso(last);$('rangeError').textContent='';
+ for(const b of $('quick').children)b.classList.toggle('active',first===tomorrow&&last-first+1===+b.value)
+}
+function applyDates(a,b){
+ if(!dateOK(a)||!dateOK(b)||a>b){$('rangeError').textContent='Choose valid dates, with the end on or after the start.';return}
+ first=a;last=b;syncRange();render()
+}
+$('period').onsubmit=e=>{e.preventDefault();applyDates(offset($('from').value),offset($('to').value))};
+for(const b of $('quick').children)b.onclick=()=>applyDates(tomorrow,tomorrow+Number(b.value)-1);
+syncRange();
+$('restaurant').innerHTML=M.venues.map((v,i)=>opt(i,v+' · '+M.cuisine[i])).join('');
+$('kind').innerHTML=Object.keys(types).map(k=>opt(k,types[k][0])).join('');
+
+const num=(v,p=0)=>v.toLocaleString('en-IN',{minimumFractionDigits:p,maximumFractionDigits:p}),money=v=>'₹'+num(v),signed=(v,p=1)=>(v>0?'+':'')+num(v,p);
+let venue=0,mode='kg',lengthDays=30,events=[],editing=-1,data=[],sample=false;
+function loadVenue(){
+ venue=+$('restaurant').value;events=[];sample=false;
+ let raw;try{raw=localStorage.getItem('sprig1-'+venue)}catch{}
+ if(raw){try{events=JSON.parse(raw).filter(e=>Object.hasOwn(types,e.k)&&dateOK(e.a)&&dateOK(e.b)&&e.a<=e.b)}catch{}}
+ else if(!venue){sample=true;events=[{k:'promotion',a:tomorrow+6,b:tomorrow+8},{k:'cricket',a:tomorrow+13,b:tomorrow+13},{k:'bulk_order',a:tomorrow+21,b:tomorrow+21}]}
+ $('item').innerHTML=opt(-1,'All ingredients')+M.names.map((n,i)=>M.kg[venue][i]?opt(i,n):'').join('');
+ render()
+}
+function save(){
+ sample=false;events.sort((a,b)=>a.a-b.a);
+ try{localStorage.setItem('sprig1-'+venue,JSON.stringify(events))}catch{}
+ render()
+}
+function edit(i=-1){
+ editing=i;let e=events[i]||{k:'promotion',a:Math.min(last,first+4),b:Math.min(last,first+4)};
+ $('editTitle').textContent=i<0?'Add event':'Edit event';$('forVenue').textContent=M.venues[venue]+' · '+M.cuisine[venue]+' · Scenario';
+ $('kind').value=e.k;$('start').value=iso(e.a);$('end').value=iso(e.b);hint();$('editor').showModal()
+}
+function hint(){
+ const k=$('kind').value,limit=types[k][3],a=offset($('start').value),b=offset($('end').value);
+ $('error').textContent='';
+ $('hint').textContent=(k==='closure'?'Demand and ingredient costs fall to zero during a closure.':limit&&b>limit?'Beyond day '+limit+', this scenario reuses a shorter-horizon event effect. Its accuracy is untested.':'Applies only to this restaurant’s scenario.')+(a<first||b>last?' The timeline will switch to the event dates.':'')
+}
+$('start').onchange=()=>{if(offset($('end').value)<offset($('start').value))$('end').value=$('start').value;hint()};
+$('end').onchange=$('kind').onchange=hint;
+$('form').onsubmit=e=>{
+ e.preventDefault();let k=$('kind').value,a=offset($('start').value),b=offset($('end').value);
+ if(a>b)return $('error').textContent='End must be on or after start.';
+ if(events.some((v,i)=>i!==editing&&v.k===k&&v.a<=b&&v.b>=a))return $('error').textContent='This event type overlaps an existing entry. Edit that entry instead.';
+ events[editing<0?events.length:editing]={k,a,b};$('editor').close();
+ if(a<first||b>last){first=a;last=b;syncRange()}save()
+};
+function removeEvent(i){events.splice(i,1);save()}
+let previous;
+$('clear').onclick=()=>{if(events.length){previous={venue,events};events=[]}else if(previous?.venue===venue){events=previous.events;previous=null}save()};
+function weights(d,index){
+ d=Math.min(30,d);
+ const anchors=[1,7,14,30],hi=anchors.find(x=>x>=d),lo=anchors.filter(x=>x<=d).pop(),t=(d-lo)/(hi-lo||1);
+ return M.weights[lo][index].map((v,i)=>v+(M.weights[hi][index][i]-v)*t)
+}
+function predict(d,v,scenario){
+ const active=scenario.filter(e=>e.a<=d&&d<=e.b), has=k=>Number(active.some(e=>e.k===k));
+ const w=weights(d,0),p=weights(d,1),weekend=[0,6].includes(dateOf(d).getUTCDay());
+ const ratio=w[0]+w[1]*weekend+weights(Math.min(d,7),0)[3]*has('promotion')+
+ M.weights[1][0][4]*has('bulk_order')+weights(Math.min(d,14),0)[5]*(has('cricket')+has('city_fair'))+
+ w[6]*has('Christmas')+w[7]*has('holiday')+w[8+M.cat[v]]*has('Diwali');
+ const count=has('closure')?0:Math.min(M.capacity[v],Math.max(0,ratio*M.typical[v]));
+ const fest=has('Christmas')+has('Diwali')+[1,2,3].filter(t=>scenario.some(e=>['Christmas','Diwali'].includes(e.k)&&e.a===d+t)).length;
+ return M.names.map((name,i)=>{
+ const m=M.market[i],price=m*M.terms[v][i]*Math.max(.01,p[0]+p[1]*(M.mean_price[i]/m-1)+p[2]*(M.fast[i]/m-1)+p[i+3]*fest);
+ const kg=count*M.kg[v][i];return {kg,price,cost:kg*price*M.waste[v][i]}
+ })
+}
+const sum=a=>a.reduce((x,y)=>x+y,0);
+function series(key,index=-1,baseline=false){
+ return data.map(r=>{const items=baseline?r.base:r.sc;return index<0?sum(items.map(x=>x[key])):items[index][key]})
+}
+function spark(a,color){
+ const min=Math.min(...a),delta=Math.max(...a)-min||1;
+ const points=a.map((v,i)=>(a.length===1?50:i*100/(a.length-1))+','+(34-29*(v-min)/delta)).join(' ');
+ return '<svg class="spark" viewBox="0 0 100 40"><polygon points="0,40 '+points+' 100,40" fill="'+color+'" opacity=".08"/><polyline fill="none" stroke="'+color+'" stroke-width="1.7" stroke-linejoin="round" points="'+points+'"/></svg>'
+}
+function cards(){
+ const kg=series('kg'),cost=series('cost'),baseCost=series('cost',-1,true),diff=cost.map((v,i)=>v-baseCost[i]),delta=sum(diff);
+ const change=(a,b)=>'<span class="change">'+signed((sum(a)/sum(b)-1)*100)+'%</span> vs baseline';
+ $('cards').innerHTML=[['box','Forecast demand',num(sum(kg),1)+' <span>kg</span>',change(kg,series('kg',-1,true)),kg,'','#0f9069'],
+ ['rupee','Ingredient cost',money(sum(cost)),change(cost,series('cost',-1,true)),cost,'blue','#547acb'],
+ ['trend','Event cost impact',(delta<0?'−':delta>0?'+':'')+money(Math.abs(delta)),new Set(data.filter(r=>r.active.length).map(r=>r.d)).size+' event days · '+lengthDays+' days total',diff,'gold','#d99035']]
+ .map(([i,t,v,h,a,cls,color])=>'<article class="card"><div class="flex"><span class="badge '+cls+'">'+icon(i)+'</span>'+t+'</div><div class="val">'+v+'</div><small>'+h+'</small>'+spark(a,color)+'</article>').join('')
+}
+function render(){
+ lengthDays=last-first+1;
+ $('periodLabel').textContent=span(first,last);
+ $('rangeNote').textContent=lengthDays+' day'+(lengthDays===1?'':'s')+' · '+(last>30?'Beyond 30 Jan 2026, estimates use the 30-day model with fixed historical prices, weekday and event adjustments.':'Synthetic forecast from 31 Dec 2025. Intermediate model weights are interpolated.');
+ data=Array.from({length:lengthDays},(_,i)=>first+i).map(d=>({d,base:predict(d,venue,[]),sc:predict(d,venue,events),active:events.filter(e=>e.a<=d&&e.b>=d)}));
+ $('list').innerHTML=events.map(({a,b,k},i)=>'<div class="space event"><div class="flex"><div class="badge '+types[k][2]+'">'+icon(types[k][1])+'</div><div style="margin-left:6px"><strong>'+types[k][0]+'</strong><br><small>'+span(a,b)+(a>last||b<first?' · outside view':b>types[k][3]?' · extended':'')+'</small></div></div><div class="flex"><button class="ghost" aria-label="Edit '+types[k][0]+'" onclick="edit('+i+')">'+icon('edit')+'</button><button class="ghost" aria-label="Remove '+types[k][0]+'" onclick="removeEvent('+i+')">'+icon('trash')+'</button></div></div>').join('')||'<div class="empty">Add an event to compare its impact against the baseline.</div>';
+ $('note').textContent=sample?'Example scenario':events.length?'Extended = shorter lead effect':'Baseline only';
+ $('clear').textContent=events.length?'Clear all':previous?.venue===venue?'Undo clear':'';
+ const day=+$('day').value;$('day').innerHTML=opt(0,'Full period')+data.map(r=>opt(r.d,format(r.d))).join('');$('day').value=day>=first&&day<=last?day:0;
+ cards();chart();table()
+}
+function metric(key){mode=key;chart()}
+function chart(){
+ $('demand').classList.toggle('active',mode==='kg');$('cost').classList.toggle('active',mode==='cost');
+ const plot=$('plot'),i=+$('item').value,a=series(mode,i),b=series(mode,i,true),w=plot.clientWidth,h=plot.clientHeight,
+ left=mode==='kg'?46:63,right=w-16,bottom=h-32,top=22,max=Math.max(...a,...b)*1.12,min=Math.max(0,Math.min(...a,...b)-max*.16),
+ x=j=>lengthDays===1?(left+right)/2:left+j*(right-left)/(lengthDays-1),y=value=>bottom-(value-min)/(max-min)*(bottom-top),
+ points=arr=>arr.map((v,j)=>x(j)+','+y(v)).join(' '),
+ label=v=>mode==='kg'?num(v,v<10?2:1)+' kg':money(v);
+ let svg='<svg tabindex="0" role="img" aria-label="Daily '+(mode==='kg'?'demand':'cost')+' forecast. Use arrow keys to explore and Enter to select a date."><defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#48b98d" stop-opacity=".26"/><stop offset="1" stop-color="#48b98d" stop-opacity=".02"/></linearGradient></defs>';
+ for(let j=0;j<=4;j++){
+ const v=min+j*(max-min)/4;
+ svg+='<path d="M'+left+' '+y(v)+'H'+right+'" stroke="#e6ece6" stroke-dasharray="4 3"/><text x="'+(left-8)+'" y="'+(y(v)+4)+'" text-anchor="end" font-size="11" fill="#60726a">'+(mode==='kg'?num(v,v<10?1:0)+' kg':money(v))+'</text>'
+ }
+ const ticks=Math.min(w<480?4:7,lengthDays);
+ for(let j=0;j<ticks;j++){
+ const t=Math.round((lengthDays-1)*j/Math.max(1,ticks-1));
+ svg+='<text x="'+x(t)+'" y="'+(h-10)+'" text-anchor="middle" font-size="11" fill="#61746b">'+short(first+t)+'</text>'
+ }
+ data.forEach((r,j)=>{if(r.active.length)svg+='<path d="M'+x(j)+' '+top+'V'+bottom+'" stroke="#f6e1c9" stroke-width="'+Math.min(18,(right-left)/lengthDays)+'" opacity=".57"/>'});
+ svg+='<polygon points="'+left+','+bottom+' '+points(a)+' '+right+','+bottom+'" fill="url(#fill)"/><polyline points="'+points(a)+'" stroke="#087759" fill="none" stroke-linejoin="round" stroke-width="3"/><polyline points="'+points(b)+'" stroke="#82928a" fill="none" stroke-width="1.7" stroke-dasharray="5 4"/>';
+ data.forEach((r,j)=>{svg+='<circle cx="'+x(j)+'" cy="'+y(a[j])+'" r="'+(r.active.length?5:2.8)+'" fill="'+(r.active.length?'#e17a31':'#087759')+'" stroke="white" stroke-width="1.3"/>'});
+ plot.innerHTML=svg+'<path id="guide" stroke="#58776b" stroke-dasharray="3 3"/></svg><div class="tip" hidden></div>';
+ const tip=plot.lastChild;let j=0;
+ function show(){
+ const r=data[j];tip.hidden=false;tip.innerHTML='<b>'+format(r.d)+' · '+(r.d>30?'Extended':[1,7,14,30].includes(r.d)?'Model':'Interpolated')+'</b><br>With events &nbsp; '+label(a[j])+'<br>Baseline &nbsp; '+label(b[j])+r.active.map(e=>'<br>'+types[e.k][0]).join('');
+ tip.style.left=Math.max(0,Math.min(w-tip.offsetWidth,x(j)+(x(j)>w/2?-tip.offsetWidth-8:8)))+'px';tip.style.top='4px';$('guide').setAttribute('d','M'+x(j)+' '+top+'V'+bottom)
+ }
+ function hover(e){j=Math.max(0,Math.min(lengthDays-1,Math.round((e.clientX-plot.getBoundingClientRect().left-left)*(lengthDays-1)/(right-left))));show()}
+ function hide(){tip.hidden=true;$('guide').removeAttribute('d')}
+ plot.onpointermove=hover;plot.onpointerleave=hide;plot.firstChild.onblur=hide;
+ plot.onclick=e=>{hover(e);$('day').value=j+first;table()};
+ plot.onkeydown=e=>{if(e.key==='Enter'){$('day').value=j+first;table()}else if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();j=Math.min(lengthDays-1,Math.max(0,j+(e.key==='ArrowLeft'?-1:1)));show()}else hide()}
+}
+function table(){
+ const day=+$('day').value,period=day?[data[day-first]]:data;
+ $('summary').textContent=day?format(day)+' · '+(period[0].active.map(e=>types[e.k][0]).join(', ')||'No scheduled events'):'All '+lengthDays+' days · Changes compared with baseline';
+ const rows=M.names.map((n,i)=>{
+ const total=(k,base=false)=>sum(period.map(r=>(base?r.base:r.sc)[i][k]));
+ return {n,i,q:total('kg'),b:total('kg',true),c:total('cost'),bc:total('cost',true),p:total('price')/period.length}
+ }).filter(r=>M.kg[venue][r.i]).sort((a,b)=>b.c-a.c);
+ $('tbody').innerHTML=rows.map(r=>'<tr><td>'+r.n+'</td><td>'+num(r.q,2)+'</td><td>'+signed(r.q-r.b,2)+'</td><td>'+num(r.p,2)+'</td><td>'+money(r.c)+'<span class="bar"><i style="width:'+100*r.c/(rows[0].c||1)+'%"></i></span></td><td>'+signed(r.c-r.bc,0)+'</td></tr>').join('')
+}
+function downloadCSV(){
+ let lines=['restaurant,date,ingredient,events,baseline_kg,forecast_kg,price_inr_per_kg,baseline_cost_inr,forecast_cost_inr'];
+ for(const r of data)r.sc.forEach((v,i)=>{if(M.kg[venue][i])lines.push([M.venues[venue],iso(r.d),M.names[i],r.active.map(e=>types[e.k][0]).join('|'),...[r.base[i].kg,v.kg,v.price,r.base[i].cost,v.cost].map(x=>x.toFixed(4))].join(','))});
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv'}));a.download=M.venues[venue]+'-'+iso(first)+'-to-'+iso(last)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('restaurant').onchange=loadVenue;$('day').onchange=table;$('item').onchange=chart;window.onresize=chart;loadVenue()
+</script></html>
