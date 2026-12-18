@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PrepSight AI · Restaurant forecast</title>
+<title>PrepSight AI v3 · Restaurant forecast</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#182e28;background:#f6f7f2;font:14px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;--green:#076e51;--muted:#62736c;--line:#dfe5dd}
 main,nav{width:min(1280px,94%);margin:auto}header{background:#103e33;color:white}nav,.flex,.space,button,.chip,.seg,.legend{display:flex;align-items:center;gap:10px}nav,.space{justify-content:space-between}nav{height:65px}.brand{white-space:nowrap;font-weight:650;letter-spacing:-1px;font-size:25px}.logo{width:33px;color:#caf488}.divide{border-left:1px solid #ffffff40;padding-left:20px;margin-left:10px;color:#d6e7de}.dot{display:inline-block;background:#bae580;width:7px;height:7px;border-radius:50%}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #d6ded6;border-radius:9px;padding:10px 14px;cursor:pointer}button{font-weight:600;justify-content:center;white-space:nowrap}button:hover,select:hover{background:#edf4ef}button:active{transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #95bfea}.icon{width:18px;height:18px;flex-shrink:0;vertical-align:middle}.ghost{background:transparent;border:0;padding:6px;color:var(--muted)}header .ghost{color:white}header .ghost:hover{background:#ffffff20}.primary{background:var(--green);color:white;border-color:transparent}.primary:hover{background:#07543f}h1,h2,p,h3{margin:0}h1{font-size:clamp(27px,3vw,36px);letter-spacing:-1.35px;line-height:1.2}h2{font-size:19px;letter-spacing:-.45px}p,small,.muted,.legend,label{color:var(--muted)}small,.legend{font-size:12px}.title{margin:30px 0 22px}.title p{margin-top:7px}.venue{position:relative}.venue select{padding-left:42px;min-width:246px;font-weight:600}.venue .icon{position:absolute;left:14px;top:12px;color:var(--green)}.cards,.grid{display:grid;gap:18px;margin-bottom:18px}.cards{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:minmax(0,2.2fr) minmax(314px,1fr)}article{background:white;border-radius:16px;border:1px solid var(--line);padding:22px;box-shadow:0 2px 3px #173d2804;min-width:0}.card{position:relative;padding:18px 21px}.card .flex{color:#4c6058;font-weight:500}.badge{display:grid;place-items:center;width:32px;height:32px;background:#e6f4eb;color:#077e59;border-radius:10px;flex-shrink:0}.gold{color:#ad6813;background:#fff2d9}.blue{color:#4461a9;background:#eaf0ff}.val{font-size:30px;font-weight:650;letter-spacing:-1px;margin:7px 0 3px}.val span{font-size:17px;font-weight:500;letter-spacing:0}.spark{position:absolute;right:18px;width:28%;top:53px}.change{color:#087555;font-weight:600}.seg{border-radius:10px;background:#f1f3ef;padding:4px;gap:2px}.seg button{border:0;padding:6px 13px;background:transparent;font-size:13px;color:#5a6c65}.seg .active{background:white;color:#125b46;box-shadow:0 1px 4px #142d2021}.legend{gap:17px;flex-wrap:wrap;margin:17px 0 9px}.legend span{display:inline-flex;align-items:center;gap:6px}.key{width:19px;border-top:3px solid var(--green)}.base{border-top:2px dashed #89958e}.orange{background:#dc742e}.plot{height:255px;position:relative}.plot svg{width:100%;height:100%;overflow:visible;touch-action:pan-y}.tip{position:absolute;pointer-events:none;background:#123e34;color:white;padding:10px 13px;box-shadow:0 3px 10px #0002;border-radius:9px;font-size:12px;line-height:1.65;z-index:1}.tip b{color:#d2efac}.filters{padding-top:14px;border-top:1px solid #edf0eb}.filters select{padding:6px 8px;font-size:13px}.chip{font-size:12px;font-weight:600;color:#50665b;background:#f1f5ed;border-radius:20px;padding:4px 10px;gap:5px}.events{display:flex;flex-direction:column}.events .primary{padding:8px 11px;font-size:13px;gap:5px}.event{padding:15px 0;border-bottom:1px solid #edf0eb;gap:8px}.event .badge{width:39px;height:39px}.event button{padding:5px}.event strong{font-weight:600}.event .flex{gap:4px}#list{overflow:auto;max-height:275px;margin:10px 0}.events footer{margin-top:auto;padding-top:10px}.events footer button{font-size:13px;color:var(--green)}.empty{padding:34px 8px;text-align:center;color:var(--muted)}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap}td,th{padding:12px;border-bottom:1px solid #edf0eb}th{font-weight:500;font-size:13px;background:#f6f8f4;color:#52685e}td:first-child,th:first-child{text-align:left}td:first-child{font-weight:600}.scroll{overflow:auto;margin-top:18px}.bar{height:6px;border-radius:6px;background:#e8efe9;width:80px;display:inline-block;margin-left:14px;vertical-align:middle}.bar i{display:block;height:100%;border-radius:6px;background:#389574}main>footer{padding:17px 0 32px;color:var(--muted);font-size:13px}dialog{border:1px solid var(--line);border-radius:18px;width:min(440px,94%);color:inherit;padding:24px;box-shadow:0 16px 60px #0002}dialog::backdrop{background:#0e291f68}label{display:grid;gap:6px;font-weight:500;margin:16px 0}label>*{width:100%;color:#182e28}dialog p{margin:14px 0}dialog .primary{width:100%}.error{color:#ab4210}#range{padding:7px 10px;font-size:13px}.nowrap{white-space:nowrap}
@@ -17,29 +17,41 @@ main,nav{width:min(1280px,94%);margin:auto}header{background:#103e33;color:white
 #list small{font-size:11px}
 @media(max-width:700px){.rangebar label{flex:1;display:grid;min-width:0}.rangebar input{width:100%;min-width:0;padding:8px 4px}.rangebar .flex{width:100%}.rangebar .primary{width:100%}.rangebar .seg{width:100%;justify-content:space-between}.rangebar .seg button{flex:auto}.rangebar{padding:12px}.filters small{max-width:100%}}
 @media(max-width:390px){.brand{font-size:20px;gap:5px}.brand .logo{width:24px}nav .ghost{font-size:12px;padding:7px}}
+#planner{background:#e6f3eb;border:1px solid #c6e1d0;border-radius:14px;padding:16px 20px;margin-bottom:18px}
+#planner .flex{flex-wrap:wrap;gap:10px}
+#planner input{min-width:0;flex:1 1 260px;background:white}
+#planner p{margin:5px 0 0;overflow-wrap:anywhere}
+#planner button:disabled{opacity:.6}
+#planner h2{font-size:16px;margin-bottom:9px}
+#prep{color:#165e48;font-weight:600}
+#planner small{font-weight:400;margin-left:6px}
 </style>
 <header><nav><div class="flex"><div class="brand flex"><svg viewBox="0 0 36 36" class="logo" fill="currentColor"><path d="M17 32C4 31 2 22 2 14c11 0 16 6 15 18M19 24C17 10 23 5 34 4c0 13-6 18-15 20M14 15C7 13 6 7 7 2c8 2 10 7 7 13"/><circle cx="23" cy="29" r="4"/></svg>PrepSight AI</div><span class="divide">Predict demand. Plan ingredients. Protect margins.</span></div><div class="flex"><span class="status"><i class="dot"></i> &nbsp; Synthetic data &nbsp; · &nbsp; Bengaluru</span><button class="ghost" onclick="info.showModal()" aria-label="Model details" data-icon="info">Model details</button></div></nav></header>
-<main><section class="space title"><div><h1>Ingredient forecast</h1><p>Explore how upcoming events change demand and ingredient costs.</p></div><div class="flex tools"><div class="venue" data-icon="shop"><select id="restaurant" aria-label="Restaurant"></select></div><button onclick="downloadCSV()" aria-label="Export forecast CSV" data-icon="download"><span>Export CSV</span></button></div></section>
+<main><section class="space title"><div><h1>Ingredient forecast</h1><p>PrepSight v3 · Compare event plans with a regular trading day.</p></div><div class="flex tools"><div class="venue" data-icon="shop"><select id="restaurant" aria-label="Restaurant"></select></div><button onclick="downloadCSV()" aria-label="Export forecast CSV" data-icon="download"><span>Export CSV</span></button></div></section>
 <form id="period" class="space rangebar"><div class="flex"><label>From<input type="date" id="from" required></label><label>To<input type="date" id="to" required></label><button class="primary">Apply dates</button></div>
 <div class="seg" id="quick"><button type="button" value="7">Next 7 days</button><button type="button" value="30">30 days</button><button type="button" value="90">90 days</button></div>
 <p id="rangeError" class="error" role="alert"></p><p id="rangeNote" aria-live="polite"></p></form>
+<section id="planner"><h2>Event planner <small id="connection"></small></h2>
+<form class="flex" id="ask"><input id="noteText" required maxlength="200" aria-label="Event description" placeholder="Describe one event, e.g. Half price lunch special"><button id="interpret" class="primary">Interpret event</button></form>
+<p id="response" role="status"></p><p id="prep"></p></section>
 <section class="cards" id="cards" aria-live="polite"></section>
 <section class="grid"><article><div class="space chartHead"><h2>Forecast timeline</h2><div class="seg"><button id="demand" onclick="metric('kg')">Demand</button><button id="cost" onclick="metric('cost')">Cost</button></div></div>
 <div class="legend"><span><i class="key"></i>With events</span><span><i class="key base"></i>Baseline</span><span><i class="dot orange"></i>Event day</span></div>
 <div class="plot" id="plot"></div><div class="space filters"><select id="item" aria-label="Timeline ingredient"></select><small id="periodLabel"></small></div></article>
 <article class="events"><div class="space"><h2>Upcoming events</h2><button class="primary" onclick="edit()" data-icon="plus">Add event</button></div><div id="list"></div><footer class="space"><small id="note"></small><button class="ghost" id="clear"></button></footer></article></section>
 <article><div class="space tableHead"><div><h2>Ingredient breakdown</h2><p id="summary"></p></div><select id="day" aria-label="Breakdown date"></select></div><div class="scroll"><table><thead><tr><th>Ingredient</th><th>Demand (kg)</th><th>Change (kg)</th><th>Avg. ₹/kg</th><th>Forecast cost</th><th>Change (₹)</th></tr></thead><tbody id="tbody"></tbody></table></div></article>
-<footer>Synthetic history ends 31 Dec 2025 · Estimates beyond 30 days reuse the 30-day model. All costs include expected waste.</footer></main>
+<footer><a href="v3-report.html" target="_blank" rel="noopener">View v3 benchmark</a> · Synthetic history ends 31 Dec 2025 · Estimates beyond 30 days reuse the 30-day model. All costs include expected waste.</footer></main>
 <dialog id="editor"><form id="form"><div class="space"><h2 id="editTitle"></h2><button type="button" class="ghost" data-icon="x" aria-label="Close" onclick="editor.close()"></button></div><p id="forVenue"></p>
-<label>Event type<select id="kind"></select></label><div class="space"><label style="flex:1">Start<input id="start" type="date" required></label><label style="flex:1">End<input id="end" type="date" required></label></div><p id="hint"></p><p class="error" role="alert" id="error"></p><button class="primary">Save event</button></form></dialog>
+<p id="suggestion"></p><label>Event type<select id="kind"></select></label><div class="space"><label style="flex:1">Start<input id="start" type="date" required></label><label style="flex:1">End<input id="end" type="date" required></label></div><label>Known booking requests per day (0–4)<input type="number" id="requests" min="0" max="4" step="1" required></label><p id="hint"></p><p class="error" role="alert" id="error"></p><button class="primary">Save event</button></form></dialog>
 <dialog id="info"><div class="space"><h2>How forecasts work</h2><button class="ghost" data-icon="x" aria-label="Close" onclick="info.close()"></button></div>
 <p>This offline simulation uses the last 56 days of synthetic records through 31 Dec 2025. Each restaurant has an independent scenario. All added events are treated as known. Dates use the Bengaluru calendar. The baseline uses the same model without added events.</p>
-<p>Ridge models predict customer counts and market prices. Historical kg per customer, supplier terms and waste convert these to net ingredient demand and cost. Coverage is limited to the ten tracked ingredients.</p>
-<p>On the July–December 2025 synthetic test for 20 fitted venues, seven-day demand error was 12.84% and cost error was 14.27% (WAPE). These results do not validate the individual scenarios.</p>
-<p>Lead times are measured from 31 Dec 2025, independent of the viewing window. Weights between trained days are linearly interpolated. Beyond 30 days, the simulation keeps the 30-day weights and historical costs, adjusting for the actual weekday and selected events. It does not project inflation, growth or new supply shocks. Promotions beyond day 7, bulk orders after day 1 and public events beyond day 14 use the last supported effect. These extensions are unvalidated. Closures override demand. Festival prices can change up to three days beforehand.</p>
+<p>V3 fits robust regressions on 12,000 original examples. It uses recent usage, matching weekdays, events, calendar, restaurant traits and supplier quotes. Booking requests default to zero. Count requests, not guests, and enter each request once. The training range is zero to four per day. Costs include expected waste.</p>
+<p>PrepSight-2B v1 interprets one event note at a time on the local server. Review its event type and dates before saving. Manual entries bypass interpretation. Conflicting action suggestions use a rule-based fallback. No orders are placed.</p>
+<p>Lead times start on 31 Dec 2025. Estimates interpolate between 1, 7, 14 and 30 days, then reuse the 30-day model with fixed history and changing calendar features. Longer projections are exploratory. Closures override other events. National holiday averages the two national holiday effects.</p>
 <p>Events are hypothetical, including festival dates. New scenarios are stored locally when browser storage is available. The ingredient filter applies to the chart. Export includes all applicable ingredients for the selected period.</p></dialog>
 <script>
 const M=__MODEL__;
+__ENGINE__
 const $=s=>document.getElementById(s), paths={
 shop:'M3 10v11h18V10M2 10l2-7h16l2 7Q20 15 17 10Q14 15 12 10Q9 15 7 10Q4 15 2 10M9 21v-6h6v6',
 download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',info:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 11v6m0-10v.5',
@@ -49,7 +61,7 @@ trend:'M2 18l7-7 4 4 9-10M15 5h7v7',tag:'M3 3h9l10 10-9 9L3 12zM8 8h.5',ball:'M2
 star:'M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z',trash:'M3 6h18M6 6l1 15h10l1-15M9 6V3h6v3M10 10v7m4-7v7'};
 const icon=k=>'<svg class="icon" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>';
 document.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)));
-const types={promotion:['Promotion','tag','gold',7],bulk_order:['Bulk order','box','blue',1],cricket:['Cricket match','ball','',14],city_fair:['City fair','star','gold',14],closure:['Closure','shop','blue'],Diwali:['Diwali','star','gold'],Christmas:['Christmas','star',''],holiday:['National holiday','star','blue']};
+const types={bookings:['Bookings only','shop','blue'],promotion:['Promotion','tag','gold',7],bulk_order:['Bulk order','box','blue',1],cricket:['Cricket match','ball','',14],city_fair:['City fair','star','gold',14],closure:['Closure','shop','blue'],Diwali:['Diwali','star','gold'],Christmas:['Christmas','star',''],holiday:['National holiday','star','blue'],independence:['Independence Day','star','blue'],republic:['Republic Day','star','blue']};
 const opt=(v,t)=>'<option value="'+v+'">'+t+'</option>'; 
 // Store dates as calendar days since the last observation, including old January scenarios.
 const DAY=86400000,origin=Date.UTC(2025,11,31);
@@ -96,45 +108,81 @@ function save(){
  render()
 }
 function edit(i=-1){
- editing=i;let e=events[i]||{k:'promotion',a:Math.min(last,first+4),b:Math.min(last,first+4)};
+ proposed=null;editing=i;let e=events[i]||{k:'promotion',a:Math.min(last,first+4),b:Math.min(last,first+4)};
  $('editTitle').textContent=i<0?'Add event':'Edit event';$('forVenue').textContent=M.venues[venue]+' · '+M.cuisine[venue]+' · Scenario';
- $('kind').value=e.k;$('start').value=iso(e.a);$('end').value=iso(e.b);hint();$('editor').showModal()
+ $('requests').value=e.requests||0;$('kind').value=e.k;$('start').value=iso(e.a);$('end').value=iso(e.b);hint();$('editor').showModal()
 }
 function hint(){
- const k=$('kind').value,limit=types[k][3],a=offset($('start').value),b=offset($('end').value);
+ const k=$('kind').value,a=offset($('start').value),b=offset($('end').value);
  $('error').textContent='';
- $('hint').textContent=(k==='closure'?'Demand and ingredient costs fall to zero during a closure.':limit&&b>limit?'Beyond day '+limit+', this scenario reuses a shorter-horizon event effect. Its accuracy is untested.':'Applies only to this restaurant’s scenario.')+(a<first||b>last?' The timeline will switch to the event dates.':'')
+ const match=proposed&&labels[k]===proposed.event;
+ $('suggestion').textContent=match?(proposed.fallback?'Planning rule · ':'PrepSight-2B · ')+proposed.action:'';
+ $('hint').textContent=(k==='closure'?'A closure sets demand and cost to zero.':'Applies only to this restaurant.')+(a<first||b>last?' The timeline will switch to the event dates.':'')
 }
 $('start').onchange=()=>{if(offset($('end').value)<offset($('start').value))$('end').value=$('start').value;hint()};
 $('end').onchange=$('kind').onchange=hint;
 $('form').onsubmit=e=>{
  e.preventDefault();let k=$('kind').value,a=offset($('start').value),b=offset($('end').value);
+ const requests=+$('requests').value;
+ if(k==='bookings'&&!requests)return $('error').textContent='Enter at least one booking request.';
+ const others=events.filter((v,i)=>i!==editing&&v.a<=b&&v.b>=a&&v.requests);
+ if([a,...others.map(v=>Math.max(a,v.a))].some(d=>requests+others.reduce((s,v)=>s+(v.a<=d&&v.b>=d?v.requests:0),0)>4))return $('error').textContent='The combined daily total exceeds four requests.';
  if(a>b)return $('error').textContent='End must be on or after start.';
  if(events.some((v,i)=>i!==editing&&v.k===k&&v.a<=b&&v.b>=a))return $('error').textContent='This event type overlaps an existing entry. Edit that entry instead.';
- events[editing<0?events.length:editing]={k,a,b};$('editor').close();
+ events[editing<0?events.length:editing]={k,a,b,requests,ai:!!(proposed&&labels[k]===proposed.event&&!proposed.fallback)};
+ if(proposed){$('response').textContent='Event saved. Review the updated ingredient quantities below.';$('noteText').value=''}$('editor').close();
  if(a<first||b>last){first=a;last=b;syncRange()}save()
 };
 function removeEvent(i){events.splice(i,1);save()}
 let previous;
 $('clear').onclick=()=>{if(events.length){previous={venue,events};events=[]}else if(previous?.venue===venue){events=previous.events;previous=null}save()};
-function weights(d,index){
- d=Math.min(30,d);
- const anchors=[1,7,14,30],hi=anchors.find(x=>x>=d),lo=anchors.filter(x=>x<=d).pop(),t=(d-lo)/(hi-lo||1);
- return M.weights[lo][index].map((v,i)=>v+(M.weights[hi][index][i]-v)*t)
-}
+const labels={bookings:'none',promotion:'promotion',bulk_order:'bulk order',cricket:'cricket',city_fair:'city fair',closure:'closure',Christmas:'Christmas',Diwali:'Diwali',independence:'Independence Day',republic:'Republic Day',holiday:'holiday'};
+M.weights[0].holiday=(M.weights[0]['Independence Day']+M.weights[0]['Republic Day'])/2;
 function predict(d,v,scenario){
- const active=scenario.filter(e=>e.a<=d&&d<=e.b), has=k=>Number(active.some(e=>e.k===k));
- const w=weights(d,0),p=weights(d,1),weekend=[0,6].includes(dateOf(d).getUTCDay());
- const ratio=w[0]+w[1]*weekend+weights(Math.min(d,7),0)[3]*has('promotion')+
- M.weights[1][0][4]*has('bulk_order')+weights(Math.min(d,14),0)[5]*(has('cricket')+has('city_fair'))+
- w[6]*has('Christmas')+w[7]*has('holiday')+w[8+M.cat[v]]*has('Diwali');
- const count=has('closure')?0:Math.min(M.capacity[v],Math.max(0,ratio*M.typical[v]));
- const fest=has('Christmas')+has('Diwali')+[1,2,3].filter(t=>scenario.some(e=>['Christmas','Diwali'].includes(e.k)&&e.a===d+t)).length;
- return M.names.map((name,i)=>{
- const m=M.market[i],price=m*M.terms[v][i]*Math.max(.01,p[0]+p[1]*(M.mean_price[i]/m-1)+p[2]*(M.fast[i]/m-1)+p[i+3]*fest);
- const kg=count*M.kg[v][i];return {kg,price,cost:kg*price*M.waste[v][i]}
+ const entries=scenario.filter(e=>e.a<=d&&d<=e.b);
+ const active=entries.filter(e=>e.k!=='bookings').map(e=>labels[e.k]);
+ const requests=entries.reduce((s,e)=>s+(Number.isInteger(e.requests)?e.requests:0),0);
+ const h=Math.min(30,d),anchors=[1,7,14,30],lo=anchors.filter(x=>x<=h).pop(),hi=anchors.find(x=>x>=h);
+ const target=iso(d),weekday=dateOf(d).getUTCDay();
+ return M.names.map((item,i)=>{
+  if(!M.kg[v][i])return {kg:0,price:0,cost:0};
+  const x={item,target,events:active,category:M.cuisine[v],capacity:M.capacity[v],requests,
+   weekday_mean:M.weekday[weekday][v][i],mean56:M.mean56[v][i],last:M.last[v][i],
+   mean7:M.mean7[v][i],price56:M.price56[v][i],waste:M.waste[v][i]};
+  const a=forecastV3(M.weights,{...x,days:lo});
+  if(lo===hi)return a;
+  const b=forecastV3(M.weights,{...x,days:hi}),t=(h-lo)/(hi-lo);
+  const kg=a.kg+t*(b.kg-a.kg),price=a.price+t*(b.price-a.price);
+  return {kg,price,cost:kg*price*(1+x.waste/100)}
  })
 }
+const token='__LOCAL_TOKEN__',live=location.protocol==='http:'&&!token.startsWith('__');
+$('connection').textContent=live?'PrepSight-2B · Local':'Manual mode';
+if(!live){
+ $('ask').style.display='none';
+ $('response').textContent='Use the public Space for AI interpretation. You can still add events manually.'
+}
+let proposed=null;
+$('ask').onsubmit=async e=>{
+ e.preventDefault();
+ const note=$('noteText').value.trim(),v=venue;
+ if(!note)return;
+ $('interpret').disabled=true;
+ $('response').textContent='Interpreting this note locally…';
+ try{
+  const r=await fetch('/plan',{method:'POST',headers:{'Content-Type':'application/json','X-PrepSight':token},body:JSON.stringify({note}),signal:AbortSignal.timeout(95000)});
+  if(!r.ok)throw Error();
+  const plan=reviewPlan(await r.json());
+  if(v!==venue||note!==$('noteText').value.trim()||$('editor').open)return void($('response').textContent='Scenario changed. Interpret again.');
+  if(plan.event==='none')return void($('response').textContent='No event identified. Review your note or add an event manually.');
+  edit();proposed=plan;
+  $('kind').value=Object.keys(labels).find(k=>labels[k]===plan.event);
+  $('start').value=$('end').value=iso(first);
+  $('response').textContent='Review the proposed type and dates. Only saved events affect the forecast.';
+  hint()
+ }catch{$('response').textContent='Local interpretation unavailable. Use Add event to choose a type manually.'}
+ finally{$('interpret').disabled=false}
+};
 const sum=a=>a.reduce((x,y)=>x+y,0);
 function series(key,index=-1,baseline=false){
  return data.map(r=>{const items=baseline?r.base:r.sc;return index<0?sum(items.map(x=>x[key])):items[index][key]})
@@ -155,10 +203,10 @@ function cards(){
 function render(){
  lengthDays=last-first+1;
  $('periodLabel').textContent=span(first,last);
- $('rangeNote').textContent=lengthDays+' day'+(lengthDays===1?'':'s')+' · '+(last>30?'Beyond 30 Jan 2026, estimates use the 30-day model with fixed historical prices, weekday and event adjustments.':'Synthetic forecast from 31 Dec 2025. Intermediate model weights are interpolated.');
+ $('rangeNote').textContent=lengthDays+' day'+(lengthDays===1?'':'s')+' · '+(last>30?'Beyond 30 Jan 2026, estimates use the 30-day model with fixed history and seasonal adjustments.':'Synthetic forecast from 31 Dec 2025. Intermediate model weights are interpolated.');
  data=Array.from({length:lengthDays},(_,i)=>first+i).map(d=>({d,base:predict(d,venue,[]),sc:predict(d,venue,events),active:events.filter(e=>e.a<=d&&e.b>=d)}));
- $('list').innerHTML=events.map(({a,b,k},i)=>'<div class="space event"><div class="flex"><div class="badge '+types[k][2]+'">'+icon(types[k][1])+'</div><div style="margin-left:6px"><strong>'+types[k][0]+'</strong><br><small>'+span(a,b)+(a>last||b<first?' · outside view':b>types[k][3]?' · extended':'')+'</small></div></div><div class="flex"><button class="ghost" aria-label="Edit '+types[k][0]+'" onclick="edit('+i+')">'+icon('edit')+'</button><button class="ghost" aria-label="Remove '+types[k][0]+'" onclick="removeEvent('+i+')">'+icon('trash')+'</button></div></div>').join('')||'<div class="empty">Add an event to compare its impact against the baseline.</div>';
- $('note').textContent=sample?'Example scenario':events.length?'Extended = shorter lead effect':'Baseline only';
+ $('list').innerHTML=events.map(({a,b,k,ai,requests},i)=>'<div class="space event"><div class="flex"><div class="badge '+types[k][2]+'">'+icon(types[k][1])+'</div><div style="margin-left:6px"><strong>'+types[k][0]+'</strong><br><small>'+span(a,b)+(requests?' · '+Number(requests)+' requests/day':'')+(ai?'<br>AI · '+prepActions[labels[k]]:'')+(a>last||b<first?' · outside view':'')+'</small></div></div><div class="flex"><button class="ghost" aria-label="Edit '+types[k][0]+'" onclick="edit('+i+')">'+icon('edit')+'</button><button class="ghost" aria-label="Remove '+types[k][0]+'" onclick="removeEvent('+i+')">'+icon('trash')+'</button></div></div>').join('')||'<div class="empty">Add an event to compare its impact against the baseline.</div>';
+ $('note').textContent=sample?'Example scenario':events.length?'Saved scenario':'Baseline only';
  $('clear').textContent=events.length?'Clear all':previous?.venue===venue?'Undo clear':'';
  const day=+$('day').value;$('day').innerHTML=opt(0,'Full period')+data.map(r=>opt(r.d,format(r.d))).join('');$('day').value=day>=first&&day<=last?day:0;
  cards();chart();table()
@@ -203,12 +251,20 @@ function table(){
  const total=(k,base=false)=>sum(period.map(r=>(base?r.base:r.sc)[i][k]));
  return {n,i,q:total('kg'),b:total('kg',true),c:total('cost'),bc:total('cost',true),p:total('price')/period.length}
  }).filter(r=>M.kg[venue][r.i]).sort((a,b)=>b.c-a.c);
+ const upcoming=events.filter(e=>e.b>=first&&e.a<=last).sort((a,b)=>Math.max(first,a.a)-Math.max(first,b.a));
+ const next=upcoming[0],focus=next&&data[Math.max(0,next.a-first)];
+ if(focus){
+  const event=focus.active.find(e=>e.k==='closure')||next;
+  const change=focus.sc.map((x,i)=>({item:M.names[i],kg:x.kg-focus.base[i].kg})).sort((a,b)=>Math.abs(b.kg)-Math.abs(a.kg))[0];
+  $('prep').textContent=(event.ai?'AI plan':'Next event')+' · '+format(focus.d)+' · '+types[event.k][0]+' · '+(event.k==='bookings'?'confirm reservations':prepActions[labels[event.k]]||'confirm holiday deliveries')+'. Largest daily change: '+change.item+' '+signed(change.kg,2)+' kg.'
+ }else $('prep').textContent='Regular prep · No events in this period.';
  $('tbody').innerHTML=rows.map(r=>'<tr><td>'+r.n+'</td><td>'+num(r.q,2)+'</td><td>'+signed(r.q-r.b,2)+'</td><td>'+num(r.p,2)+'</td><td>'+money(r.c)+'<span class="bar"><i style="width:'+100*r.c/(rows[0].c||1)+'%"></i></span></td><td>'+signed(r.c-r.bc,0)+'</td></tr>').join('')
 }
 function downloadCSV(){
- let lines=['restaurant,date,ingredient,events,baseline_kg,forecast_kg,price_inr_per_kg,baseline_cost_inr,forecast_cost_inr'];
- for(const r of data)r.sc.forEach((v,i)=>{if(M.kg[venue][i])lines.push([M.venues[venue],iso(r.d),M.names[i],r.active.map(e=>types[e.k][0]).join('|'),...[r.base[i].kg,v.kg,v.price,r.base[i].cost,v.cost].map(x=>x.toFixed(4))].join(','))});
+ let lines=['restaurant,date,ingredient,events,baseline_kg,forecast_kg,price_inr_per_kg,baseline_cost_inr,forecast_cost_inr,booking_requests'];
+ for(const r of data)r.sc.forEach((v,i)=>{if(M.kg[venue][i])lines.push([M.venues[venue],iso(r.d),M.names[i],r.active.map(e=>types[e.k][0]).join('|'),...[r.base[i].kg,v.kg,v.price,r.base[i].cost,v.cost].map(x=>x.toFixed(4)),r.active.reduce((s,e)=>s+(Number(e.requests)||0),0)].join(','))});
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv'}));a.download=M.venues[venue]+'-'+iso(first)+'-to-'+iso(last)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 }
 $('restaurant').onchange=loadVenue;$('day').onchange=table;$('item').onchange=chart;window.onresize=chart;loadVenue()
 </script></html>
+

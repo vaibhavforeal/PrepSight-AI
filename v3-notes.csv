@@ -1,0 +1,17 @@
+Note,Expected,Predicted,Suggested action
+Regular service as usual,none,none,use regular prep
+Christmas lunch rush,Christmas,Christmas,confirm festival deliveries
+Diwali family dinner,Diwali,Diwali,confirm festival deliveries
+August 15 Independence Day gathering,Independence Day,Independence Day,confirm festival deliveries
+Catering for 100 guests,bulk order,bulk order,confirm bulk quantities
+A city fair is being held nearby,city fair,city fair,check fair attendance
+We are shut all day,closure,closure,pause purchasing
+Buy one get one free,promotion,promotion,check promotional stock
+Nothing special on the calendar,none,none,use regular prep
+December 25 Christmas celebration,Christmas,Christmas,confirm festival deliveries
+Festival of lights celebration,Diwali,promotion,check promotional stock
+India celebrates independence on August 15,Independence Day,Independence Day,confirm festival deliveries
+A company needs 200 lunch boxes,bulk order,bulk order,confirm bulk quantities
+A street fair outside our shop,city fair,city fair,check fair attendance
+Restaurant closed for maintenance,closure,closure,pause purchasing
+Weekend discount on the menu,promotion,promotion,check promotional stock

@@ -8,7 +8,27 @@ How much of an ingredient will a restaurant use on a particular day, and what wi
 
 [Model weights on Hugging Face](https://huggingface.co/mivhaanfr/PrepSight-AI) · [Code, offline dashboard and GGUF adapter on GitHub](https://github.com/vaibhavforeal/PrepSight-AI)
 
-## Results on 800 held-out forecasts
+## PrepSight AI v3 · Hybrid event planner
+
+[Try the public Space](https://huggingface.co/spaces/mivhaanfr/PrepSight-AI) · [Interactive benchmark](https://mivhaanfr-prepsight-ai.hf.space/report.html) · [Space source](https://huggingface.co/spaces/mivhaanfr/PrepSight-AI/tree/main)
+
+Try **Half price lunch special**, review the proposed promotion and dates, then compare quantities and costs with regular service. Use fictional notes only.
+
+V3 uses the released PrepSight-2B v1 adapter to classify an event and suggest a prep action. Robust regressions fitted on 12,000 original training examples forecast usage and price. The calculator adds expected waste. V3 is an application version. The downloadable adapter remains v1.
+
+| Method | Demand WAPE | Supplier price WAPE | Ingredient cost WAPE |
+| --- | ---: | ---: | ---: |
+| **V3 hybrid** | **13.39%** | **5.27%** | **14.21%** |
+| PrepSight-2B v1 direct | 15.56% | 5.70% | 17.72% |
+| Historical baseline | 15.52% | 5.82% | 16.54% |
+
+Across 800 frozen synthetic forecasts, v3 reduced cost WAPE by 2.33 percentage points against history (paired 95% interval for the reduction 0.76 to 3.89 points) and 3.51 points against v1 (1.49 to 5.85). We resampled restaurants 10,000 times. On 62 scheduled-event cases, cost WAPE was 11.55% versus 23.06% for history. These figures measure forecasting error. Actual savings have yet to be measured.
+
+All eight distinct structured labels were recognized. Numerical-only predictions matched v3 exactly on these cases. The adapter adds a natural-language interface. In a separate 16-note wording check, 15 classifications matched expectations. “Festival of lights celebration” was mistaken for a promotion. Review suggestions before use. Earlier results informed design, so these intervals are exploratory. Scenarios beyond 30 days reuse the longest horizon.
+
+Download v3-report.html, v3-scores.csv and v3-intervals.csv for subgroup results. The earlier files and direct adapter evaluation below remain available.
+
+## V1 direct forecast benchmark
 
 | Model | Demand WAPE | Price WAPE | Cost WAPE |
 | --- | ---: | ---: | ---: |
@@ -24,7 +44,7 @@ Fine-tuning substantially improved the base model. The historical method had low
 
 The simulator covers 25 fictional Bengaluru restaurants, 10 ingredients and 274,000 daily rows over 2023–2025. No customer identities are used. Adaption Adaptive Data ran deduplication and checklist verification on 1,200 training pairs. We kept original prompts and completions because automatic enhancements changed numerical labels. AutoScientist trained a Qwen3.5-2B LoRA adapter for one epoch with rank 16 and alpha 32.
 
-The test spans July–December 2025 with 200 cases each at 1, 7, 14 and 30 days. Five unseen restaurants account for 400 cases. Only 62 cases include a scheduled event. On those cases PrepSight AI scored 20.91% demand, 4.84% price and 23.07% cost WAPE. These synthetic results do not establish real-world purchasing accuracy or causal event effects. Validate on local observations before operational use.
+The test spans July–December 2025 with 200 cases each at 1, 7, 14 and 30 days. Five unseen restaurants account for 400 cases. Only 62 cases include a scheduled event. On those cases the v1 adapter scored 20.91% demand, 4.84% price and 23.07% cost WAPE. These synthetic results do not establish real-world purchasing accuracy or causal event effects. Validate on local observations before operational use.
 
 ## Run the benchmarked adapter
 
@@ -44,7 +64,7 @@ The example sends one synthetic request to the local server with greedy decoding
 
 ## Explore the project
 
-Download and open **Dashboard.html** locally to choose a restaurant, change future dates and add events. This offline demo runs a separate ridge regression model. Use **forecast.py** for Qwen inference. Open **benchmark.html** for a breakdown by ingredient, horizon and restaurant group.
+Download and open **Dashboard.html** locally to choose a restaurant, change future dates and add events. This offline demo runs the v3 numerical engine with manual event selection. The Space adds PrepSight-2B interpretation. Use **forecast.py** for Qwen inference. Open **benchmark.html** for a breakdown by ingredient, horizon and restaurant group.
 
 ## Reproduce the synthetic data and scores
 
@@ -59,4 +79,4 @@ python score.py base_predictions.csv
 python score.py tuned_predictions.csv
 ```
 
-To retrain the offline dashboard model, run `python train.py` followed by `python build_dashboard.py`. The Qwen training pilot is generated at `Adaption/upload/pilot.csv`. Keep the evaluation files under `Adaption/local_only` separate from training.
+After generating the data and pairs, run `python build_dashboard.py` to rebuild the v3 offline dashboard. Use the Space source for hosted inference. The Qwen training pilot is generated at `Adaption/upload/pilot.csv`. Keep the evaluation files under `Adaption/local_only` separate from training.
