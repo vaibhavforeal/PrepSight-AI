@@ -5,7 +5,7 @@ import pandas as pd
 import numpy as np
 
 ROOT=Path(__file__).resolve().parent
-DATA=ROOT.parents[1]
+DATA=ROOT/'Adaption'
 FIELDS=['demand_kg','price_inr_per_kg','cost_inr']
 PATTERN=re.compile(r'Forecast (.*?) for one day at a (.*?) restaurant in Bengaluru\. As of ([\d-]+), target ([\d-]+) \((\w+), (\d+) days ahead\)\. Capacity (\d+) customers/day\. Scheduled events: (.*?)\. Booking requests known for target: (\d+)\. Past 56 days: mean daily use ([\d.]+) kg, waste ([\d.]+)% of usage\. Last four matching weekdays averaged ([\d.]+) kg\. Supplier INR/kg: latest ([\d.]+), 7-day mean ([\d.]+), 56-day mean ([\d.]+)\.')
 def parse(prompts):
@@ -70,5 +70,6 @@ if __name__=='__main__':
     pred=predict(pd.read_csv(DATA/'upload/full.csv'),prompts.prompt)
     pred.insert(0,'id',prompts.id)
     pred.to_csv(ROOT/f'numeric_{split}.csv',index=False)
+
 
 

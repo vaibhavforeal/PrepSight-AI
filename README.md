@@ -10,7 +10,7 @@ How much of an ingredient will a restaurant use on a particular day, and what wi
 
 ## PrepSight AI v3 · Hybrid event planner
 
-[Try the public Space](https://huggingface.co/spaces/mivhaanfr/PrepSight-AI) · [Interactive benchmark](https://mivhaanfr-prepsight-ai.hf.space/report.html) · [Space source](https://huggingface.co/spaces/mivhaanfr/PrepSight-AI/tree/main)
+[Try the public Space](https://huggingface.co/spaces/mivhaanfr/PrepSight-AI) · [Download interactive benchmark](https://huggingface.co/mivhaanfr/PrepSight-AI/resolve/main/v3-report.html?download=true) · [Space source](https://huggingface.co/spaces/mivhaanfr/PrepSight-AI/tree/main)
 
 Try **Half price lunch special**, review the proposed promotion and dates, then compare quantities and costs with regular service. Use fictional notes only.
 
@@ -80,3 +80,4 @@ python score.py tuned_predictions.csv
 ```
 
 After generating the data and pairs, run `python build_dashboard.py` to rebuild the v3 offline dashboard. Use the Space source for hosted inference. The Qwen training pilot is generated at `Adaption/upload/pilot.csv`. Keep the evaluation files under `Adaption/local_only` separate from training.
+
